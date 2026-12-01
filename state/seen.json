@@ -4,7 +4,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 13
+   "last_count": 11
   },
   "AB180": {
    "fail_streak": 2,
@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 0,
+   "fail_streak": 1,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 32,
+   "fail_streak": 33,
    "initialized": true,
    "last_count": 105
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 32,
+   "fail_streak": 33,
    "initialized": true,
    "last_count": 105
   },
@@ -45,7 +45,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 3
+   "last_count": 4
   },
   "당근": {
    "adapter": "greenhouse",
@@ -57,7 +57,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 105
+   "last_count": 103
   },
   "백패커": {
    "adapter": "greeting",
@@ -69,19 +69,19 @@
    "adapter": "banksalad",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 14
+   "last_count": 15
   },
   "버킷플레이스": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 57
+   "last_count": 58
   },
   "아모레퍼시픽": {
    "adapter": "successfactors",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 11
+   "last_count": 14
   },
   "에이블리": {
    "adapter": "ably",
@@ -93,7 +93,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 27
+   "last_count": 26
   },
   "와드(캐치테이블)": {
    "adapter": "greeting",
@@ -105,7 +105,7 @@
    "adapter": "kakao",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 16
+   "last_count": 17
   },
   "카카오게임즈": {
    "adapter": "greeting",
@@ -117,7 +117,7 @@
    "adapter": "kakaobank",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 31
+   "last_count": 32
   },
   "카카오스타일": {
    "fail_streak": 2,
@@ -146,19 +146,19 @@
    "adapter": "naver",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 10
+   "last_count": 11
   },
   "토스": {
    "adapter": "toss",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 283
+   "last_count": 278
   },
   "힐링페이퍼(강남언니)": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 46
+   "last_count": 45
   }
  },
  "jobs": {
@@ -3138,6 +3138,14 @@
    "status": "filtered",
    "title": "통·번역 및 업무지원 담당자 (계약직)"
   },
+  "놀유니버스|247057": {
+   "attempts": 0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "reason": "고용형태: 아르바이트",
+   "status": "filtered",
+   "title": "통·번역 담당자 (아르바이트)"
+  },
   "당근|4288939003": {
    "attempts": 0,
    "first_seen": "2026-11-02",
@@ -3290,6 +3298,14 @@
    "status": "sent",
    "title": "Communication Manager (인턴) - 경영지원 (커뮤니케이션)"
   },
+  "당근|5843608003": {
+   "attempts": 0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "reason": "",
+   "status": "sent",
+   "title": "Government Relations Manager (인턴) - 경영지원 (대외협력)"
+  },
   "당근|5919465003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -3365,7 +3381,7 @@
   "당근|6640388003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "reason": "자격요건 3년 이상: Product Manager(Product Owner) 경력 3년 이상이신 분",
    "status": "filtered",
    "title": "Product Manager - 광고 (광고 상품)"
@@ -4453,7 +4469,7 @@
   "무신사|236000": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-12-01",
    "reason": "직무 제외 (제목: hr)",
    "status": "filtered",
    "title": "HR Generalist (무신사로지스틱스)"
@@ -5258,6 +5274,22 @@
    "status": "filtered",
    "title": "K-POP 파트너십 마케터"
   },
+  "무신사|246556": {
+   "attempts": 0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "reason": "경력 7년 이상",
+   "status": "filtered",
+   "title": "Operations Planning Manager"
+  },
+  "무신사|246974": {
+   "attempts": 0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "reason": "직무 제외 (제목: engineer)",
+   "status": "filtered",
+   "title": "Product Engineer (Product Engineering Lab)"
+  },
   "백패커|162371": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -5553,6 +5585,14 @@
    "reason": "직무 제외 (제목: sales)",
    "status": "filtered",
    "title": "[AI-Native Sales] 금융 솔루션 전문가 (채용연계형 인턴)"
+  },
+  "뱅크샐러드|91288": {
+   "attempts": 0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "reason": "경력 10년 이상",
+   "status": "filtered",
+   "title": "[리더십] CISO (정보보호최고책임자)"
   },
   "뱅크샐러드|91296": {
    "attempts": 0,
@@ -6322,6 +6362,14 @@
    "status": "filtered",
    "title": "서비스 운영 매니저 (계약직)"
   },
+  "버킷플레이스|246724": {
+   "attempts": 0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "reason": "직무 제외 (제목: 보건관리자)",
+   "status": "filtered",
+   "title": "안전보건관리자"
+  },
   "버킷플레이스|94033": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -6589,7 +6637,7 @@
   "아모레퍼시픽|1368205066": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-09",
+   "last_seen": "2026-12-01",
    "reason": "직무 제외 (제목: account manager)",
    "status": "filtered",
    "title": "[경력] '26년 AMOREPACIFIC 경력채용_아마존(일본) Account Manager 담당"
@@ -6709,7 +6757,7 @@
   "아모레퍼시픽|1370325066": {
    "attempts": 0,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-01",
    "reason": "자격요건 7년 이상: 경력: 스킨케어 상품 기획(BM) 및 상품 개발 관련 경험 7년~10년 있으신 분",
    "status": "filtered",
    "title": "[경력] '26년 AMOREPACIFIC 경력채용_스킨케어 글로벌 상품 기획/개발(BM) 담당"
@@ -6777,6 +6825,14 @@
    "reason": "직무 제외 (제목: vmd)",
    "status": "filtered",
    "title": "[경력] '26년 AMOREPACIFIC 경력채용_VMD 디자인 담당"
+  },
+  "아모레퍼시픽|1371125566": {
+   "attempts": 0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "reason": "직무 제외 (제목: 마케팅)",
+   "status": "filtered",
+   "title": "[경력] '26년 AMOREPACIFIC 경력채용_브랜드 IMC 캠페인 및 마케팅 콘텐츠 기획 및 실행 담당"
   },
   "에이블리|0Eu5yjmY": {
    "attempts": 0,
@@ -7594,6 +7650,14 @@
    "status": "filtered",
    "title": "Global Connectivity & Operation Manager"
   },
+  "여기어때컴퍼니|246792": {
+   "attempts": 0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "reason": "경력 5년 이상",
+   "status": "filtered",
+   "title": "Financial Accountant"
+  },
   "여기어때컴퍼니|28796": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -8290,6 +8354,14 @@
    "status": "filtered",
    "title": "선물하기/톡딜 CM기획_어시스턴트"
   },
+  "카카오|P-14598": {
+   "attempts": 0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "reason": "고용형태: 어시스턴트",
+   "status": "filtered",
+   "title": "선물하기 패션CM_어시스턴트"
+  },
   "카카오게임즈|151266": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -8525,7 +8597,7 @@
   "카카오뱅크|238675": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "reason": "직무 제외 (직군: compliance)",
    "status": "filtered",
    "title": "STR 모니터링 담당자 (계약직)"
@@ -10474,6 +10546,14 @@
    "status": "filtered",
    "title": "[KREAM] 영업 기획 체험형 인턴 모집"
   },
+  "크림|30005780": {
+   "attempts": 0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "reason": "직무 제외 (제목: 마케팅)",
+   "status": "filtered",
+   "title": "[KREAM] CRM 마케팅 체험형 인턴"
+  },
   "토스|4071101003": {
    "attempts": 0,
    "first_seen": "2026-10-31",
@@ -10938,6 +11018,14 @@
    "status": "sent",
    "title": "여신 제도 Manager"
   },
+  "토스|5425435003": {
+   "attempts": 0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "reason": "",
+   "status": "sent",
+   "title": "Data Analyst"
+  },
   "토스|5452510003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -11389,7 +11477,7 @@
   "토스|6277148003": {
    "attempts": 0,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-12-01",
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "채용 어시스턴트"
@@ -14010,6 +14098,22 @@
    "status": "filtered",
    "title": "AI Platform Engineer"
   },
+  "토스|8220724003": {
+   "attempts": 0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "reason": "직무 제외 (직군: insurance)",
+   "status": "filtered",
+   "title": "보험 리드 운영 담당자"
+  },
+  "토스|8220725003": {
+   "attempts": 0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "reason": "직무 제외 (제목: md)",
+   "status": "filtered",
+   "title": "Category MD (홈·키친)"
+  },
   "힐링페이퍼(강남언니)|10053": {
    "attempts": 0,
    "first_seen": "2026-10-21",
@@ -14547,6 +14651,7 @@
   "넥슨코리아|[빅게임본부] 게임 ux 리서치 (인턴)": "2026-10-15",
   "넥슨코리아|[전략분석실] 데이터분석가 (근무지: 제주본사)": "2026-10-15",
   "당근|communication manager (인턴) - 경영지원 (커뮤니케이션)": "2026-11-02",
+  "당근|government relations manager (인턴) - 경영지원 (대외협력)": "2026-12-01",
   "당근|product manager (인턴) - 커뮤니티 (모임)": "2026-10-20",
   "당근|trust & safety manager - 로컬 잡스": "2026-10-15",
   "백패커|[아이디어스] 온라인 커머스 운영지원": "2026-10-15",
@@ -14595,7 +14700,7 @@
   "토스|ceo staff": "2026-10-15",
   "토스|collections manager": "2026-10-23",
   "토스|corporate development manager": "2026-10-15",
-  "토스|data analyst": "2026-10-15",
+  "토스|data analyst": "2026-12-01",
   "토스|data governance manager": "2026-10-15",
   "토스|data manager (mart)": "2026-10-24",
   "토스|data product manager": "2026-10-15",
