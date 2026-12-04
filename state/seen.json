@@ -4,7 +4,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 12
+   "last_count": 11
   },
   "AB180": {
    "fail_streak": 2,
@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 35,
+   "fail_streak": 36,
    "initialized": true,
    "last_count": 105
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 35,
+   "fail_streak": 36,
    "initialized": true,
    "last_count": 105
   },
@@ -45,13 +45,13 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 5
+   "last_count": 6
   },
   "당근": {
    "adapter": "greenhouse",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 49
+   "last_count": 51
   },
   "무신사": {
    "adapter": "greeting",
@@ -69,13 +69,13 @@
    "adapter": "banksalad",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 22
+   "last_count": 23
   },
   "버킷플레이스": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 58
+   "last_count": 60
   },
   "아모레퍼시픽": {
    "adapter": "successfactors",
@@ -105,7 +105,7 @@
    "adapter": "kakao",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 17
+   "last_count": 16
   },
   "카카오게임즈": {
    "adapter": "greeting",
@@ -134,25 +134,25 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 34
+   "last_count": 37
   },
   "컬리": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 67
+   "last_count": 65
   },
   "크림": {
    "adapter": "naver",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 10
+   "last_count": 11
   },
   "토스": {
    "adapter": "toss",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 270
+   "last_count": 268
   },
   "힐링페이퍼(강남언니)": {
    "adapter": "greeting",
@@ -3170,6 +3170,14 @@
    "status": "filtered",
    "title": "인바운드그룹, Leader"
   },
+  "놀유니버스|247504": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "직무 제외 (제목: 영업)",
+   "status": "filtered",
+   "title": "Account Manager - 온라인숙박영업 (계약직)"
+  },
   "당근|4288939003": {
    "attempts": 0,
    "first_seen": "2026-11-02",
@@ -3361,6 +3369,14 @@
    "reason": "직무 제외 (제목: engineer)",
    "status": "filtered",
    "title": "Software Engineer, Frontend - 로컬 잡스"
+  },
+  "당근|6277494003": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "직무 제외 (제목: engineer)",
+   "status": "filtered",
+   "title": "Software Engineer, Data - 당근페이"
   },
   "당근|6285317003": {
    "attempts": 0,
@@ -3825,6 +3841,14 @@
    "reason": "직무 제외 (제목: engineer)",
    "status": "filtered",
    "title": "Software Engineer, Backend (인턴) - 서비스 코어 (지도)"
+  },
+  "당근|8225290003": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "직무 제외 (제목: designer)",
+   "status": "filtered",
+   "title": "Product Designer (인턴) - 중고차"
   },
   "무신사|167927": {
    "attempts": 0,
@@ -5362,6 +5386,14 @@
    "status": "filtered",
    "title": "Legal & Compliance Manager (무신사페이먼츠)"
   },
+  "무신사|247438": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "경력 7년 이상",
+   "status": "filtered",
+   "title": "Product Manager (Global)"
+  },
   "백패커|162371": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -5737,6 +5769,14 @@
    "reason": "직무 제외 (제목: dba)",
    "status": "filtered",
    "title": "Database Administrator (DBA)"
+  },
+  "뱅크샐러드|97691": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "직무 제외 (제목: designer)",
+   "status": "filtered",
+   "title": "BX Designer (BX 디자이너)"
   },
   "버킷플레이스|141773": {
    "attempts": 0,
@@ -6489,6 +6529,22 @@
    "reason": "직무 제외 (제목: 보건관리자)",
    "status": "filtered",
    "title": "안전보건관리자"
+  },
+  "버킷플레이스|247235": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "",
+   "status": "sent",
+   "title": "Last Mile Operations Manager(서부)"
+  },
+  "버킷플레이스|247385": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "직무 제외 (제목: 영업)",
+   "status": "filtered",
+   "title": "B2B 영업 매니저 (O2O서비스) (호남권)"
   },
   "버킷플레이스|94033": {
    "attempts": 0,
@@ -9754,6 +9810,30 @@
    "status": "filtered",
    "title": "[어시스턴트] 오프라인 결제환경 개선 프로젝트 현장 운영 지원"
   },
+  "카카오페이|247419": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "직무 제외 (제목: 마케팅)",
+   "status": "filtered",
+   "title": "[어시스턴트] 서비스 마케팅 업무 지원"
+  },
+  "카카오페이|247435": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "직무 제외 (제목: 마케팅)",
+   "status": "filtered",
+   "title": "[어시스턴트] 오프라인결제 마케팅 업무 지원"
+  },
+  "카카오페이|247470": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "고용형태: 어시스턴트",
+   "status": "filtered",
+   "title": "[어시스턴트] 상생사업 업무 지원"
+  },
   "카카오페이|93966": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -10506,6 +10586,14 @@
    "status": "filtered",
    "title": "컬리N마트 온사이트마케팅 매니저"
   },
+  "컬리|247423": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "직무 제외 (제목: md)",
+   "status": "filtered",
+   "title": "생활 MD (가전)"
+  },
   "컬리|78179": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -10737,6 +10825,14 @@
    "reason": "직무 제외 (제목: 마케팅)",
    "status": "filtered",
    "title": "[KREAM] CRM 마케팅 체험형 인턴"
+  },
+  "크림|30005789": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "직무 제외 (직군: design)",
+   "status": "filtered",
+   "title": "[KREAM] 콘텐츠 디자인 체험형 인턴"
   },
   "토스|4071101003": {
    "attempts": 0,
@@ -12149,7 +12245,7 @@
   "토스|7372842003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-10",
+   "last_seen": "2026-12-04",
    "reason": "직무 제외 (제목: 상담)",
    "status": "filtered",
    "title": "Customer Guider (단순상담)"
@@ -14370,6 +14466,22 @@
    "status": "filtered",
    "title": "Category MD (홈·키친)"
   },
+  "토스|8223198003": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "직무 제외 (제목: md)",
+   "status": "filtered",
+   "title": "토스쇼핑 MD 전직군 집중 채용 (12/7~12/27)"
+  },
+  "토스|8224094003": {
+   "attempts": 0,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "reason": "직무 제외 (직군: design)",
+   "status": "filtered",
+   "title": "Visual Design Assistant (Product)"
+  },
   "힐링페이퍼(강남언니)|10053": {
    "attempts": 0,
    "first_seen": "2026-10-21",
@@ -14930,6 +15042,7 @@
   "백패커|[텐바이텐] pb 상품 운영 매니저": "2026-10-15",
   "뱅크샐러드|[채용연계형 인턴십] ai native operation manager": "2026-10-15",
   "버킷플레이스|ceo staff assistant (인턴)": "2026-10-15",
+  "버킷플레이스|last mile operations manager(서부)": "2026-12-04",
   "버킷플레이스|오프라인 amd (인턴)": "2026-11-26",
   "아모레퍼시픽|[경력] '26년 amorepacific 경력채용_m&a/투자전략 담당": "2026-11-21",
   "아모레퍼시픽|[경력] '26년 amorepacific 경력채용_글로벌 gtm 담당": "2026-10-15",
