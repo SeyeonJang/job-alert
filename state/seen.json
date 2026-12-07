@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 9,
+   "fail_streak": 10,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 41,
+   "fail_streak": 42,
    "initialized": true,
    "last_count": 105
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 41,
+   "fail_streak": 42,
    "initialized": true,
    "last_count": 105
   },
@@ -51,13 +51,13 @@
    "adapter": "greenhouse",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 48
+   "last_count": 47
   },
   "무신사": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 101
+   "last_count": 99
   },
   "백패커": {
    "adapter": "greeting",
@@ -361,6 +361,14 @@
    "reason": "경력 5년 이상",
    "status": "filtered",
    "title": "[하이페라] 디렉팅 PM"
+  },
+  "111퍼센트(게임회사)|247569": {
+   "attempts": 0,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "reason": "직무 제외 (제목: qa)",
+   "status": "filtered",
+   "title": "게임 QA"
   },
   "SSG닷컴|5259": {
    "attempts": 0,
@@ -13434,6 +13442,14 @@
    "status": "filtered",
    "title": "Design System Assistant"
   },
+  "토스|7991000003": {
+   "attempts": 0,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "reason": "직무 제외 (제목: fp&a)",
+   "status": "filtered",
+   "title": "Core FP&A Manager"
+  },
   "토스|7991005003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -14349,7 +14365,7 @@
   "토스|8215133003": {
    "attempts": 0,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-07",
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "음성 검수 어시스턴트"
@@ -14485,7 +14501,7 @@
   "토스|8223198003": {
    "attempts": 0,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "토스쇼핑 MD 전직군 집중 채용 (12/7~12/27)"
