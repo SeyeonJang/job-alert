@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 11,
+   "fail_streak": 12,
    "initialized": true,
    "last_count": 7
   },
@@ -21,7 +21,7 @@
    "adapter": "naver",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 15
+   "last_count": 16
   },
   "네이버페이": {
    "adapter": "naver",
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 0,
+   "fail_streak": 1,
    "initialized": true,
    "last_count": 127
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 0,
+   "fail_streak": 1,
    "initialized": true,
    "last_count": 127
   },
@@ -57,7 +57,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 100
+   "last_count": 103
   },
   "백패커": {
    "adapter": "greeting",
@@ -75,13 +75,13 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 60
+   "last_count": 62
   },
   "아모레퍼시픽": {
    "adapter": "successfactors",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 10
+   "last_count": 11
   },
   "에이블리": {
    "adapter": "ably",
@@ -99,13 +99,13 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 49
+   "last_count": 48
   },
   "카카오": {
    "adapter": "kakao",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 16
+   "last_count": 15
   },
   "카카오게임즈": {
    "adapter": "greeting",
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "initialized": true,
    "last_count": 25
   },
@@ -134,13 +134,13 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 41
+   "last_count": 40
   },
   "컬리": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 67
+   "last_count": 68
   },
   "크림": {
    "adapter": "naver",
@@ -158,7 +158,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 43
+   "last_count": 42
   }
  },
  "jobs": {
@@ -913,6 +913,14 @@
    "reason": "자격요건 10년 이상: 유관 경력 10년 이상으로, 사업/서비스 총괄 또는 조직 리딩, 플랫폼 사업 운영 경험이 있으신 분",
    "status": "filtered",
    "title": "[네이버웹툰] TW WEBTOON Lead (경력)"
+  },
+  "네이버|30005798": {
+   "attempts": 0,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "reason": "자격요건 4년 이상: 운영, 그로스 또는 사업·손익 관리 분야에서 4년 이상의 경력이 있으신 분",
+   "status": "filtered",
+   "title": "[네이버웹툰] 글로벌 서비스 PM (경력)"
   },
   "넥슨|10009": {
    "attempts": 0,
@@ -5610,6 +5618,14 @@
    "status": "filtered",
    "title": "Associate MD (트렌드상품 & IP 기획)"
   },
+  "무신사|243053": {
+   "attempts": 0,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "reason": "경력 7년 이상",
+   "status": "filtered",
+   "title": "Product Manager (Core Partner Growth)"
+  },
   "무신사|243059": {
    "attempts": 0,
    "first_seen": "2026-11-04",
@@ -5949,7 +5965,7 @@
   "무신사|246974": {
    "attempts": 0,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-08",
    "reason": "직무 제외 (제목: engineer)",
    "status": "filtered",
    "title": "Product Engineer (Product Engineering Lab)"
@@ -5993,6 +6009,22 @@
    "reason": "경력 7년 이상",
    "status": "filtered",
    "title": "Product Manager (Global)"
+  },
+  "무신사|247674": {
+   "attempts": 0,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "reason": "직무 제외 (제목: 영업)",
+   "status": "filtered",
+   "title": "B2B 특판 영업 담당자"
+  },
+  "무신사|247747": {
+   "attempts": 0,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "reason": "직무 제외 (제목: engineer)",
+   "status": "filtered",
+   "title": "Engineering Manager (Service Platform)"
   },
   "백패커|162371": {
    "attempts": 0,
@@ -7146,6 +7178,22 @@
    "status": "filtered",
    "title": "B2B 영업 매니저 (O2O서비스) (호남권)"
   },
+  "버킷플레이스|247710": {
+   "attempts": 0,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "reason": "직무 제외 (제목: fulfillment)",
+   "status": "filtered",
+   "title": "Fulfillment Operation Manager(서부)"
+  },
+  "버킷플레이스|247827": {
+   "attempts": 0,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "reason": "직무 제외 (제목: engineer)",
+   "status": "filtered",
+   "title": "AI Engineer"
+  },
   "버킷플레이스|94033": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -7617,6 +7665,14 @@
    "reason": "자격요건 3년 이상: 경력: Data Analytics/Data Science 관련 3년 이상 또는 이에 준하는 전문성을 보유한 분",
    "status": "filtered",
    "title": "[경력] '26년 AMOREPACIFIC 경력채용_Customer Data Scientis(고객 데이터 분석 및  Intelligence 전문가) 담당"
+  },
+  "아모레퍼시픽|1371383566": {
+   "attempts": 0,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "reason": "직무 제외 (제목: 세무)",
+   "status": "filtered",
+   "title": "[경력] '26년 AMOREPACIFIC 경력채용_세무관리 담당"
   },
   "에이블리|0Eu5yjmY": {
    "attempts": 0,
@@ -10601,6 +10657,14 @@
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "생활 MD 운영지원 (계약직)"
+  },
+  "컬리|192241": {
+   "attempts": 0,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "reason": "직무 제외 (제목: md)",
+   "status": "filtered",
+   "title": "패션 MD 운영지원 담당자 (계약직)"
   },
   "컬리|195949": {
    "attempts": 0,
