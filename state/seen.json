@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 15,
+   "fail_streak": 16,
    "initialized": true,
    "last_count": 7
   },
@@ -21,7 +21,7 @@
    "adapter": "naver",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 17
+   "last_count": 19
   },
   "네이버페이": {
    "adapter": "naver",
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "initialized": true,
    "last_count": 127
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "initialized": true,
    "last_count": 127
   },
@@ -51,13 +51,13 @@
    "adapter": "greenhouse",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 48
+   "last_count": 49
   },
   "무신사": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 106
+   "last_count": 109
   },
   "백패커": {
    "adapter": "greeting",
@@ -69,7 +69,7 @@
    "adapter": "banksalad",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 23
+   "last_count": 24
   },
   "버킷플레이스": {
    "adapter": "greeting",
@@ -81,13 +81,13 @@
    "adapter": "successfactors",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 15
+   "last_count": 19
   },
   "에이블리": {
    "adapter": "ably",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 37
+   "last_count": 38
   },
   "여기어때컴퍼니": {
    "adapter": "greeting",
@@ -103,7 +103,7 @@
   },
   "카카오": {
    "adapter": "kakao",
-   "fail_streak": 0,
+   "fail_streak": 1,
    "initialized": true,
    "last_count": 14
   },
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 5,
+   "fail_streak": 6,
    "initialized": true,
    "last_count": 25
   },
@@ -140,25 +140,25 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 69
+   "last_count": 71
   },
   "크림": {
    "adapter": "naver",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 11
+   "last_count": 9
   },
   "토스": {
    "adapter": "toss",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 262
+   "last_count": 266
   },
   "힐링페이퍼(강남언니)": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 42
+   "last_count": 41
   }
  },
  "jobs": {
@@ -914,6 +914,14 @@
    "status": "filtered",
    "title": "[네이버웹툰] TW WEBTOON Lead (경력)"
   },
+  "네이버|30005786": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "",
+   "status": "sent",
+   "title": "[NAVER CLOUD] 네이버 클라우드 플랫폼(NCP) IaaS/AI Factory 상품 기획 (경력)"
+  },
   "네이버|30005798": {
    "attempts": 0,
    "first_seen": "2026-12-08",
@@ -945,6 +953,14 @@
    "reason": "직무 제외 (제목: 마케터)",
    "status": "filtered",
    "title": "[SNOW] 브라질 컨텐츠 마케터 (계약직)"
+  },
+  "네이버|30005810": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "자격요건 4년 이상: 연차 4년 이상이신 분",
+   "status": "filtered",
+   "title": "[네이버웹툰] 일본 콘텐츠 프로그래밍 전략 매니저 / JP Content Programming Strategy Manager (경력)"
   },
   "넥슨|10009": {
    "attempts": 0,
@@ -4010,6 +4026,14 @@
    "status": "filtered",
    "title": "Test Automation Engineer"
   },
+  "당근|6338693003": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "직무 제외 (제목: engineer)",
+   "status": "filtered",
+   "title": "Software Engineer, Frontend (인턴) - 중고차"
+  },
   "당근|6573822003": {
    "attempts": 0,
    "first_seen": "2026-10-20",
@@ -5381,7 +5405,7 @@
   "무신사|240063": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-10",
+   "last_seen": "2026-12-10",
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "Buying MD (글로벌 여성패션)"
@@ -6098,6 +6122,30 @@
    "status": "filtered",
    "title": "여성 잡화 MD (29CM)"
   },
+  "무신사|248038": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "직무 제외 (제목: 스타일리스트)",
+   "status": "filtered",
+   "title": "스타일리스트 (29CM)"
+  },
+  "무신사|248069": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "경력 7년 이상",
+   "status": "filtered",
+   "title": "Product Manager (주문/결제/클레임)"
+  },
+  "무신사|248125": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "직무 제외 (제목: 마케터)",
+   "status": "filtered",
+   "title": "글로벌 온사이트 마케터"
+  },
   "백패커|162371": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -6433,6 +6481,14 @@
    "reason": "직무 제외 (제목: engineer)",
    "status": "filtered",
    "title": "Senior DevOps Engineer (시니어 데브옵스 엔지니어)"
+  },
+  "뱅크샐러드|248050": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "경력 5년 이상",
+   "status": "filtered",
+   "title": "[지점장급 채용] 보험 그로스 매니저 (Growth Manager) - 신인 육성"
   },
   "뱅크샐러드|91288": {
    "attempts": 0,
@@ -7509,7 +7565,7 @@
   "아모레퍼시픽|1367284866": {
    "attempts": 0,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-10",
    "reason": "자격요건 3년 이상: 경력: 관련 경력 3년 이상",
    "status": "filtered",
    "title": "[경력] '26년 AMOREPACIFIC 경력채용_국내/글로벌 상품개발 담당"
@@ -7517,7 +7573,7 @@
   "아모레퍼시픽|1368052866": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-10-18",
+   "last_seen": "2026-12-10",
    "reason": "직무 제외 (제목: 마케팅)",
    "status": "filtered",
    "title": "[경력] '26년 INNISFREE 경력채용_글로벌 소셜 마케팅"
@@ -7637,7 +7693,7 @@
   "아모레퍼시픽|1369917366": {
    "attempts": 0,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-12-10",
    "reason": "자격요건 5년 이상: 경력 기간: 관련 경험 5년 이상",
    "status": "filtered",
    "title": "[경력] '26년 AMOREPACIFIC 경력채용_그룹 내부감사 담당"
@@ -7769,6 +7825,14 @@
    "reason": "직무 제외 (제목: 마케팅)",
    "status": "filtered",
    "title": "[경력] '26년 AMOREPACIFIC 경력채용_글로벌 마케팅커뮤니케이션 담당"
+  },
+  "아모레퍼시픽|1371530266": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "직무 제외 (제목: 영업)",
+   "status": "filtered",
+   "title": "[경력] '26년 INNISFREE 경력채용_글로벌 e커머스 영업(Amazon·TikTok Shop)"
   },
   "에이블리|0Eu5yjmY": {
    "attempts": 0,
@@ -8061,7 +8125,7 @@
   "에이블리|hXTEr6AS": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-17",
+   "last_seen": "2026-12-10",
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "라이프 영업 MD"
@@ -8217,6 +8281,14 @@
    "reason": "",
    "status": "sent",
    "title": "사업 개발 매니저 인턴"
+  },
+  "에이블리|uBeRnDbk": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "경력 3년 이상",
+   "status": "filtered",
+   "title": "뷰티 PB BM"
   },
   "에이블리|uU3aZ6Uk": {
    "attempts": 0,
@@ -8641,6 +8713,14 @@
    "reason": "직무 제외 (제목: sales)",
    "status": "filtered",
    "title": "Sales & Operations Manager [New Business]"
+  },
+  "여기어때컴퍼니|248139": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "직무 제외 (제목: sales)",
+   "status": "filtered",
+   "title": "AD Sales Manager [충청지역]"
   },
   "여기어때컴퍼니|28796": {
    "attempts": 0,
@@ -10722,6 +10802,14 @@
    "status": "filtered",
    "title": "[어시스턴트] 대출 마케팅 업무 지원"
   },
+  "카카오페이|248047": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "고용형태: 어시스턴트",
+   "status": "filtered",
+   "title": "[어시스턴트] BDA 광고 데이터 산출 업무 지원"
+  },
   "카카오페이|93966": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -11522,6 +11610,30 @@
    "status": "filtered",
    "title": "크리에이터 프로그램 매니저"
   },
+  "컬리|248015": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "직무 제외 (제목: 마케터)",
+   "status": "filtered",
+   "title": "글로벌 뷰티PB 콘텐츠 마케터 (인턴)"
+  },
+  "컬리|248029": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "직무 제외 (제목: 개발자)",
+   "status": "filtered",
+   "title": "핀테크 백엔드 개발자 (정산)"
+  },
+  "컬리|248052": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "직무 제외 (직군: 보안)",
+   "status": "filtered",
+   "title": "레드팀(모의해킹 및 취약점 대응) 담당자"
+  },
   "컬리|78179": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -12045,7 +12157,7 @@
   "토스|4734599003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-10",
+   "last_seen": "2026-12-10",
    "reason": "직무 제외 (제목: account manager)",
    "status": "filtered",
    "title": "Account Manager"
@@ -12301,7 +12413,7 @@
   "토스|5546961003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-10",
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "Category MD (생활 - 가구/홈데코/주방용품)"
@@ -13061,7 +13173,7 @@
   "토스|6659882003": {
    "attempts": 0,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-10",
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "Category MD (패션)"
@@ -13253,7 +13365,7 @@
   "토스|7509161003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-12-10",
    "reason": "직무 제외 (직군: hr)",
    "status": "filtered",
    "title": "Childcare Teacher(토스커뮤니티 어린이집 교사)"
@@ -13917,7 +14029,7 @@
   "토스|7806870003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-10",
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "Category MD (뷰티)"
@@ -14181,7 +14293,7 @@
   "토스|7893777003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-10",
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "Category MD (신선식품 Unit Leader - 과일, 채소)"
@@ -14413,7 +14525,7 @@
   "토스|7993808003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-10-16",
+   "last_seen": "2026-12-10",
    "reason": "직무 제외 (직군: compliance)",
    "status": "filtered",
    "title": "Retail Operations Specialist (금융사기방지)"
@@ -14797,7 +14909,7 @@
   "토스|8032794003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-10",
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "Category MD (가공식품)"
@@ -15365,7 +15477,7 @@
   "토스|8217497003": {
    "attempts": 0,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-10",
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "카테고리 MD (퍼스널케어)"
@@ -15413,7 +15525,7 @@
   "토스|8220725003": {
    "attempts": 0,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-10",
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "Category MD (홈·키친)"
@@ -15433,6 +15545,14 @@
    "reason": "직무 제외 (직군: design)",
    "status": "filtered",
    "title": "Visual Design Assistant (Product)"
+  },
+  "토스|8229595003": {
+   "attempts": 0,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "reason": "직무 제외 (제목: 총무)",
+   "status": "filtered",
+   "title": "전산총무 담당자"
   },
   "힐링페이퍼(강남언니)|10053": {
    "attempts": 0,
@@ -15981,6 +16101,7 @@
  },
  "sent_titles": {
   "네이버|[naver cloud] defense frontier 방산 사업개발 (경력)": "2026-11-05",
+  "네이버|[naver cloud] 네이버 클라우드 플랫폼(ncp) iaas/ai factory 상품 기획 (경력)": "2026-12-10",
   "네이버|[naver] 2027 naver 동계 인턴십 : business 트랙": "2026-11-13",
   "네이버|[네이버웹툰] byus product lead (경력)": "2026-11-24",
   "네이버|[네이버웹툰] cuts make 기획 (체험형 인턴)": "2026-11-30",
