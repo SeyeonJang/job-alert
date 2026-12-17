@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 24,
+   "fail_streak": 25,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "initialized": true,
    "last_count": 126
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "initialized": true,
    "last_count": 126
   },
@@ -93,7 +93,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 23
+   "last_count": 24
   },
   "와드(캐치테이블)": {
    "adapter": "greeting",
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 14,
+   "fail_streak": 15,
    "initialized": true,
    "last_count": 25
   },
@@ -152,13 +152,13 @@
    "adapter": "toss",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 263
+   "last_count": 262
   },
   "힐링페이퍼(강남언니)": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 41
+   "last_count": 40
   }
  },
  "jobs": {
@@ -8937,6 +8937,14 @@
    "reason": "직무 제외 (직군: 영업)",
    "status": "filtered",
    "title": "Global Connectivity & Operation Manager"
+  },
+  "여기어때컴퍼니|246116": {
+   "attempts": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "reason": "직무 제외 (제목: marketer)",
+   "status": "filtered",
+   "title": "Brand Marketer"
   },
   "여기어때컴퍼니|246792": {
    "attempts": 0,
