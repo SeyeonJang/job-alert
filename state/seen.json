@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 25,
+   "fail_streak": 26,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 2,
+   "fail_streak": 3,
    "initialized": true,
    "last_count": 126
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 2,
+   "fail_streak": 3,
    "initialized": true,
    "last_count": 126
   },
@@ -57,7 +57,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 103
+   "last_count": 105
   },
   "백패커": {
    "adapter": "greeting",
@@ -75,13 +75,13 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 62
+   "last_count": 64
   },
   "아모레퍼시픽": {
    "adapter": "successfactors",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 18
+   "last_count": 19
   },
   "에이블리": {
    "adapter": "ably",
@@ -93,7 +93,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 24
+   "last_count": 23
   },
   "와드(캐치테이블)": {
    "adapter": "greeting",
@@ -105,7 +105,7 @@
    "adapter": "kakao",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 14
+   "last_count": 15
   },
   "카카오게임즈": {
    "adapter": "greeting",
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 15,
+   "fail_streak": 16,
    "initialized": true,
    "last_count": 25
   },
@@ -152,13 +152,13 @@
    "adapter": "toss",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 262
+   "last_count": 263
   },
   "힐링페이퍼(강남언니)": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 40
+   "last_count": 41
   }
  },
  "jobs": {
@@ -6370,6 +6370,22 @@
    "status": "filtered",
    "title": "무신사풋웨어 MD"
   },
+  "무신사|248879": {
+   "attempts": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "reason": "직무 제외 (제목: hr)",
+   "status": "filtered",
+   "title": "HR Business Partner"
+  },
+  "무신사|248958": {
+   "attempts": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "reason": "경력 5년 이상",
+   "status": "filtered",
+   "title": "Retail Operation Manager (무신사 스탠다드)"
+  },
   "백패커|162371": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -7554,6 +7570,22 @@
    "status": "filtered",
    "title": "AI Engineer"
   },
+  "버킷플레이스|248855": {
+   "attempts": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "reason": "직무 제외 (제목: qa)",
+   "status": "filtered",
+   "title": "QA Manager"
+  },
+  "버킷플레이스|248859": {
+   "attempts": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "reason": "직무 제외 (제목: engineer)",
+   "status": "filtered",
+   "title": "Cloud Security Engineer (Incident Response)"
+  },
   "버킷플레이스|94033": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -7689,6 +7721,14 @@
    "reason": "직무 제외 (제목: 마케팅)",
    "status": "filtered",
    "title": "[경력] '26년 AMOREPACIFIC 경력채용_글로벌 마케팅 커뮤니케이션 담당(중국)"
+  },
+  "아모레퍼시픽|1364532466": {
+   "attempts": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "reason": "직무 제외 (제목: marketing)",
+   "status": "filtered",
+   "title": "[경력] '26년 AMOREPACIFIC 경력채용_Precision Marketing Audience Analytics 담당"
   },
   "아모레퍼시픽|1365051766": {
    "attempts": 0,
@@ -9769,6 +9809,14 @@
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "선물하기 및 톡딜 AMD_어시스턴트"
+  },
+  "카카오|P-14618": {
+   "attempts": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "reason": "고용형태: 어시스턴트",
+   "status": "filtered",
+   "title": "카카오 선물하기 멀티IP CM_어시스턴트"
   },
   "카카오게임즈|151266": {
    "attempts": 0,
@@ -16098,6 +16146,22 @@
    "status": "filtered",
    "title": "AI Engineer"
   },
+  "토스|8237516003": {
+   "attempts": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "reason": "",
+   "status": "sent",
+   "title": "Data Scientist (Ads Marketplace)"
+  },
+  "토스|8237541003": {
+   "attempts": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "reason": "직무 제외 (제목: compliance)",
+   "status": "filtered",
+   "title": "Compliance Manager (Consumer Protection, 소비자보호)"
+  },
   "힐링페이퍼(강남언니)|10053": {
    "attempts": 0,
    "first_seen": "2026-10-21",
@@ -16185,6 +16249,14 @@
    "reason": "직무 제외 (제목: marketer)",
    "status": "filtered",
    "title": "Digital Marketer (Contents) - Thailand"
+  },
+  "힐링페이퍼(강남언니)|189108": {
+   "attempts": 0,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "reason": "직무 제외 (제목: hr)",
+   "status": "filtered",
+   "title": "HR 운영 인턴 (체험형)"
   },
   "힐링페이퍼(강남언니)|189420": {
    "attempts": 0,
@@ -16726,6 +16798,7 @@
   "토스|collections manager": "2026-10-23",
   "토스|data analyst": "2026-12-01",
   "토스|data manager (mart)": "2026-10-24",
+  "토스|data scientist (ads marketplace)": "2026-12-17",
   "토스|fx manager (해외송금)": "2026-10-26",
   "토스|idc manager": "2026-10-28",
   "토스|internal infra operator": "2026-10-20",
