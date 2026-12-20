@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 33,
+   "fail_streak": 34,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 4,
+   "fail_streak": 0,
    "initialized": true,
    "last_count": 123
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 4,
+   "fail_streak": 0,
    "initialized": true,
    "last_count": 123
   },
@@ -75,7 +75,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 65
+   "last_count": 64
   },
   "아모레퍼시픽": {
    "adapter": "successfactors",
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 23,
+   "fail_streak": 24,
    "initialized": true,
    "last_count": 25
   },
@@ -973,7 +973,7 @@
   "넥슨|10009": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 경력 3년 이상의 게임 던전 또는 레벨 기획 경험이 있으신 분",
    "status": "filtered",
    "title": "[프로젝트DL] 던전(제작) 기획자 (근무지: 서울지사)"
@@ -981,7 +981,7 @@
   "넥슨|10013": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 7년 이상: 캐릭터 또는 몬스터 기획 관련 경력 7년 이상을 보유하신 분",
    "status": "filtered",
    "title": "[프로젝트DL] 캐릭터/몬스터 기획자 (근무지: 서울지사)"
@@ -989,7 +989,7 @@
   "넥슨|10014": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 7년 이상: 레벨 디자인 관련 경력 7년 이상을 보유하신 분",
    "status": "filtered",
    "title": "[프로젝트DL] 레벨 기획자 (근무지: 서울지사)"
@@ -997,7 +997,7 @@
   "넥슨|10016": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[프로젝트DL] 던전/전투 클라이언트 프로그래머 (근무지: 서울지사)"
@@ -1005,7 +1005,7 @@
   "넥슨|10019": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[프로젝트DL] UI 컨텐츠 클라이언트 프로그래머 (근무지: 서울지사)"
@@ -1013,7 +1013,7 @@
   "넥슨|10020": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[프로젝트DL] 최적화/보안 클라이언트 프로그래머 (근무지: 서울지사)"
@@ -1021,7 +1021,7 @@
   "넥슨|10021": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[프로젝트DL] 빌드/툴/시스템 클라이언트 프로그래머 (근무지: 서울지사)"
@@ -1029,7 +1029,7 @@
   "넥슨|10022": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시나리오)",
    "status": "filtered",
    "title": "[던파클래식] 게임 시나리오 기획자 (근무지: 서울지사)"
@@ -1037,7 +1037,7 @@
   "넥슨|10023": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 캐릭터 기획)",
    "status": "filtered",
    "title": "[던파클래식] 캐릭터 기획자 (근무지: 서울지사)"
@@ -1045,7 +1045,7 @@
   "넥슨|10024": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 컨텐츠 기획자)",
    "status": "filtered",
    "title": "[던파클래식] 컨텐츠 기획자 (근무지: 서울지사)"
@@ -1053,7 +1053,7 @@
   "넥슨|10025": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 파밍)",
    "status": "filtered",
    "title": "[던파클래식] 아이템/파밍 기획자 (근무지: 서울지사)"
@@ -1061,7 +1061,7 @@
   "넥슨|10026": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 라이브서비스)",
    "status": "filtered",
    "title": "[던파클래식] 라이브서비스 기획자 (근무지: 서울지사)"
@@ -1077,7 +1077,7 @@
   "넥슨|10038": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 5년 이상: 5년 이상 웹/모바일 서비스 기획 실무 경험을 보유하신 분",
    "status": "filtered",
    "title": "[슈터본부] 슈터플랫폼실 웹서비스 기획자"
@@ -1093,7 +1093,7 @@
   "넥슨|10076": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: ua실)",
    "status": "filtered",
    "title": "[플랫폼본부] UA실 UA 매니저"
@@ -1117,7 +1117,7 @@
   "넥슨|10105": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 엔지니어)",
    "status": "filtered",
    "title": "[슈터본부] 슈터플랫폼실 웹 애플리케이션 엔지니어"
@@ -1141,7 +1141,7 @@
   "넥슨|10197": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 경력 3년 이상의 실무 경험을 보유하신 분",
    "status": "filtered",
    "title": "[Overkill] 개발PM (근무지: 제주본사)"
@@ -1149,7 +1149,7 @@
   "넥슨|10212": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[FC그룹] FC개발실 UI 디자이너"
@@ -1173,7 +1173,7 @@
   "넥슨|10237": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[전략분석실] 데이터분석가 (근무지: 제주본사)"
@@ -1181,7 +1181,7 @@
   "넥슨|10239": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 모델러)",
    "status": "filtered",
    "title": "[프로젝트 BB] 배경모델러"
@@ -1189,7 +1189,7 @@
   "넥슨|10242": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 8년 이상: 게임, 컨설팅, 전략 기획 등 관련 분야에서 8년 이상 경험하신 분",
    "status": "filtered",
    "title": "[개발전략지원실] Senior CEO Staff (근무지: 서울지사)"
@@ -1205,7 +1205,7 @@
   "넥슨|10245": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 로컬라이제이션)",
    "status": "filtered",
    "title": "[해외전략본부] 해외라이브OPS실 서브컬쳐 게임 로컬라이제이션(영어)"
@@ -1213,7 +1213,7 @@
   "넥슨|10249": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시스템 기획자)",
    "status": "filtered",
    "title": "[프로젝트BB] 시스템 기획자"
@@ -1221,7 +1221,7 @@
   "넥슨|10258": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 로컬라이제이션)",
    "status": "filtered",
    "title": "[해외전략본부] 해외라이브OPS실 로컬라이제이션 코디네이터(영어)"
@@ -1229,7 +1229,7 @@
   "넥슨|10260": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 애니메이터)",
    "status": "filtered",
    "title": "[AA 스튜디오] 스파인 애니메이터"
@@ -1237,7 +1237,7 @@
   "넥슨|10263": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[빈딕투스: 디파잉 페이트] 서버 프로그래머"
@@ -1245,7 +1245,7 @@
   "넥슨|10266": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[마비노기 모바일] 이펙트 아티스트"
@@ -1333,7 +1333,7 @@
   "넥슨|10291": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던파모바일2D] 던전앤파이터 UI 디자이너 (근무지:서울지사)"
@@ -1349,7 +1349,7 @@
   "넥슨|10294": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 모델러)",
    "status": "filtered",
    "title": "[던전앤파이터] 3D 캐릭터모델러 (근무지 : 제주본사)"
@@ -1357,7 +1357,7 @@
   "넥슨|10297": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던파모바일2D] 2D 도트 컨텐츠 디자이너 (근무지: 서울지사)"
@@ -1365,7 +1365,7 @@
   "넥슨|10298": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던파모바일2D] 2D 도트 몬스터 디자이너 (근무지: 서울지사)"
@@ -1373,7 +1373,7 @@
   "넥슨|10299": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던파모바일2D] 2D 이펙트 디자이너 (근무지: 서울지사)"
@@ -1381,7 +1381,7 @@
   "넥슨|10305": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 파밍)",
    "status": "filtered",
    "title": "[Overkill] 성장/파밍 기획자 (근무지: 서울지사)"
@@ -1389,7 +1389,7 @@
   "넥슨|10313": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[프로젝트DL] UI/UX 디자이너 (근무지: 서울지사)"
@@ -1397,7 +1397,7 @@
   "넥슨|10316": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[Overkill] 언리얼엔진 프로그래머 (근무지: 서울지사)"
@@ -1405,7 +1405,7 @@
   "넥슨|10317": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시나리오)",
    "status": "filtered",
    "title": "[Overkill] 게임시나리오 기획자 (근무지: 제주본사)"
@@ -1413,7 +1413,7 @@
   "넥슨|10319": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시나리오)",
    "status": "filtered",
    "title": "[Overkill] 게임시나리오 기획자 (근무지: 서울지사)"
@@ -1461,7 +1461,7 @@
   "넥슨|10330": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 월드 빌더)",
    "status": "filtered",
    "title": "[낙원: LAST PARADISE] 월드 빌더"
@@ -1501,7 +1501,7 @@
   "넥슨|10362": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 엔지니어)",
    "status": "filtered",
    "title": "[인프라기술실] 네트워크 엔지니어 (근무지: 서울지사)"
@@ -1533,7 +1533,7 @@
   "넥슨|10421": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 애니메이터)",
    "status": "filtered",
    "title": "[빈딕투스: 디파잉 페이트] 연출 애니메이터"
@@ -1541,7 +1541,7 @@
   "넥슨|10425": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시나리오)",
    "status": "filtered",
    "title": "[프로젝트BB] 시나리오 기획자"
@@ -1573,7 +1573,7 @@
   "넥슨|10442": {
    "attempts": 0,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 게임 운영 서비스 또는 게임 커뮤니티 운영 경험을 3년 이상 보유하신 분",
    "status": "filtered",
    "title": "[해외전략본부] 글로벌 라이브 서비스 담당자"
@@ -1589,7 +1589,7 @@
   "넥슨|10457": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 일러스트)",
    "status": "filtered",
    "title": "[던파클래식] 일러스트레이터 (근무지: 서울지사)"
@@ -1597,7 +1597,7 @@
   "넥슨|10458": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 엔지니어)",
    "status": "filtered",
    "title": "[기술본부] 클라우드 시스템 엔지니어"
@@ -1629,7 +1629,7 @@
   "넥슨|10462": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[빈딕투스: 디파잉 페이트] 사운드 디자이너"
@@ -1637,7 +1637,7 @@
   "넥슨|10463": {
    "attempts": 0,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: legal)",
    "status": "filtered",
    "title": "[ 대표이사직속] Legal Counsel (근무지: 서울 지점)"
@@ -1653,7 +1653,7 @@
   "넥슨|10481": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[AI본부] AI Hub실 AI Context 엔지니어 (LLM, RAG / 컨텍스트 데이터 분석)"
@@ -1669,7 +1669,7 @@
   "넥슨|10516": {
    "attempts": 0,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[미디어실] 사운드 디자이너 (근무지: 제주본사)"
@@ -1685,7 +1685,7 @@
   "넥슨|10518": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[빈딕투스: 디파잉 페이트] 이펙트 아티스트"
@@ -1693,7 +1693,7 @@
   "넥슨|10548": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 애니메이터)",
    "status": "filtered",
    "title": "[블루아카이브] 2D 스파인 애니메이터"
@@ -1709,7 +1709,7 @@
   "넥슨|10556": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 밸런스)",
    "status": "filtered",
    "title": "[빈딕투스: 디파잉 페이트] 밸런스 기획자"
@@ -1717,7 +1717,7 @@
   "넥슨|10557": {
    "attempts": 0,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 5년 이상: 게임 프로젝트 개발PM 포지션으로 5년이상 업무를 수행하신 분",
    "status": "filtered",
    "title": "[PM실] 신규 프로젝트 개발 PM (근무지: 서울지사)"
@@ -1733,7 +1733,7 @@
   "넥슨|10598": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 5년 이상: 사업개발 또는 서비스 기획 경력이 5년 이상이신 분",
    "status": "filtered",
    "title": "[미디어커넥티드본부] 크리에이터 서비스 사업개발 담당자"
@@ -1741,7 +1741,7 @@
   "넥슨|10599": {
    "attempts": 0,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "고용형태: 계약",
    "status": "filtered",
    "title": "[메이플스토리] R&D 프로젝트 기획자 (계약직)"
@@ -1749,7 +1749,7 @@
   "넥슨|10600": {
    "attempts": 0,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "고용형태: 계약",
    "status": "filtered",
    "title": "[빅게임본부] 게임검증실 UX 분석가 (계약직)"
@@ -1757,7 +1757,7 @@
   "넥슨|10616": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 영상)",
    "status": "filtered",
    "title": "[미디어커넥티드본부] 미디어실 모션그래퍼(영상 기획/제작)"
@@ -1765,7 +1765,7 @@
   "넥슨|10619": {
    "attempts": 0,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 원화)",
    "status": "filtered",
    "title": "[AI본부] 캐주얼 스타일 캐릭터 원화 어시스턴트 (인턴)"
@@ -1773,7 +1773,7 @@
   "넥슨|10637": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 마케팅)",
    "status": "filtered",
    "title": "[슈터본부] AG시너지실 서든어택 마케팅 담당자"
@@ -1781,7 +1781,7 @@
   "넥슨|10638": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 4년 이상: Maya 기반 캐릭터 리깅 및 바인딩 경험 4년 이상이신 분",
    "status": "filtered",
    "title": "[슈터본부] 오버워치 리거"
@@ -1797,7 +1797,7 @@
   "넥슨|10676": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 컨텐츠 기획자)",
    "status": "filtered",
    "title": "[던파모바일2D] 던전/몬스터 컨텐츠 기획자 (근무지: 서울지사)"
@@ -1805,7 +1805,7 @@
   "넥슨|10677": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[던파모바일2D] 캐릭터기획자 (근무지: 서울지사)"
@@ -1813,7 +1813,7 @@
   "넥슨|10678": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시나리오)",
    "status": "filtered",
    "title": "[던파모바일2D] 시나리오/퀘스트 기획자 (근무지: 서울지사)"
@@ -1821,7 +1821,7 @@
   "넥슨|10679": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[던파모바일2D] 게임 경제/유료화 기획자 (근무지: 서울지사)"
@@ -1829,7 +1829,7 @@
   "넥슨|10680": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시스템 기획자)",
    "status": "filtered",
    "title": "[던파모바일2D] 게임시스템 기획자 (근무지: 서울지사)"
@@ -1837,7 +1837,7 @@
   "넥슨|10681": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 파밍)",
    "status": "filtered",
    "title": "[던파모바일2D] 코어 및 파밍 컨텐츠 기획 담당자 (근무지: 서울지사)"
@@ -1845,7 +1845,7 @@
   "넥슨|10682": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 밸런스)",
    "status": "filtered",
    "title": "[던파모바일2D] 코어 및 파밍 밸런스 기획 담당자 (근무지: 서울지사)"
@@ -1853,7 +1853,7 @@
   "넥슨|10683": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[던파모바일2D] 클라이언트 프로그래머 (근무지: 서울지사)"
@@ -1861,7 +1861,7 @@
   "넥슨|10686": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[빅게임본부] 게임검증실 UI/UX 기획자 (인턴)"
@@ -1869,7 +1869,7 @@
   "넥슨|10687": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 애니메이터)",
    "status": "filtered",
    "title": "[던전앤파이터: 아라드] 연출 애니메이터"
@@ -1877,7 +1877,7 @@
   "넥슨|10688": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시나리오)",
    "status": "filtered",
    "title": "[RX 스튜디오] 시나리오 연출가(계약직)"
@@ -1893,7 +1893,7 @@
   "넥슨|10699": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[블루아카이브] UI 아티스트"
@@ -1901,7 +1901,7 @@
   "넥슨|10700": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 모델러)",
    "status": "filtered",
    "title": "[빅게임본부] 프로덕션실 Generative AI 캐릭터 모델러 (계약직)"
@@ -1909,7 +1909,7 @@
   "넥슨|10702": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[던전앤파이터] 게임이벤트/유료화 기획자 (근무지: 제주본사)"
@@ -1917,7 +1917,7 @@
   "넥슨|10703": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 컨텐츠 기획자)",
    "status": "filtered",
    "title": "[던전앤파이터] 게임 컨텐츠 기획자 (근무지: 제주본사)"
@@ -1925,7 +1925,7 @@
   "넥슨|10704": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[던전앤파이터] 클라이언트 프로그래머 (근무지: 제주본사)"
@@ -1933,7 +1933,7 @@
   "넥슨|10705": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 게임 기획)",
    "status": "filtered",
    "title": "[메이플스토리 PC] 게임 기획자 (계약직)"
@@ -1941,7 +1941,7 @@
   "넥슨|10707": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[AI본부] 게임 도메인 AI 라벨링/평가 담당자 (인턴)"
@@ -1949,7 +1949,7 @@
   "넥슨|10716": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[던전앤파이터] 서버 프로그래머 (근무지: 제주본사)"
@@ -1957,7 +1957,7 @@
   "넥슨|10719": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 엔지니어)",
    "status": "filtered",
    "title": "[던전앤파이터] AI 엔지니어 (AI 기반 제작 생산성 R&D) (근무지: 제주본사)"
@@ -1965,7 +1965,7 @@
   "넥슨|10736": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "[미디어커넥티드본부] 라이브 방송 스튜디오 어시스턴트 (인턴)"
@@ -1973,7 +1973,7 @@
   "넥슨|10737": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "[미디어커넥티드본부] 모션캡쳐 스튜디오 어시스턴트 (인턴)"
@@ -1981,7 +1981,7 @@
   "넥슨|10738": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[메이플스토리] 모바일 UI 디자이너 (계약직)"
@@ -1989,7 +1989,7 @@
   "넥슨|10739": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 채용 담당)",
    "status": "filtered",
    "title": "[경영지원본부] 인재채용팀 채용 담당자 (근무지: 제주본사)"
@@ -1997,7 +1997,7 @@
   "넥슨|10742": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 원화)",
    "status": "filtered",
    "title": "[AI본부] 게임 아트 어시스턴트 (원화/픽셀/애니메이션)"
@@ -2005,7 +2005,7 @@
   "넥슨|10744": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 개발자)",
    "status": "filtered",
    "title": "[플랫폼본부] 플랫폼코어실 계정 인증 서버 개발자 (계약직)"
@@ -2013,7 +2013,7 @@
   "넥슨|10756": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터: 아라드] 던전 레벨 디자이너 (계약직)"
@@ -2021,7 +2021,7 @@
   "넥슨|10760": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[슈터본부] 슈터플랫폼실 UI/UX 디자이너"
@@ -2029,7 +2029,7 @@
   "넥슨|10762": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[빅게임본부] 게임검증실 게임 경험 분석가 (인턴)"
@@ -2037,7 +2037,7 @@
   "넥슨|10766": {
    "attempts": 0,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 엔지니어)",
    "status": "filtered",
    "title": "[AI본부] 모노레이크실 데이터 플랫폼 엔지니어 (계약직)"
@@ -2045,7 +2045,7 @@
   "넥슨|10769": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 원화)",
    "status": "filtered",
    "title": "[던전앤파이터] 배경원화가 (근무지: 제주본사)"
@@ -2053,7 +2053,7 @@
   "넥슨|10770": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터] 2D 컨텐츠 도트 디자이너 (근무지: 제주본사)"
@@ -2061,7 +2061,7 @@
   "넥슨|10771": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터] UI 디자이너 (근무지: 제주본사)"
@@ -2069,7 +2069,7 @@
   "넥슨|10772": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터] 2D 배경 도트 디자이너 (근무지: 제주본사)"
@@ -2077,7 +2077,7 @@
   "넥슨|10773": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터] 2D 아바타 도트 디자이너 (근무지: 제주본사)"
@@ -2085,7 +2085,7 @@
   "넥슨|10776": {
    "attempts": 0,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "고용형태: 계약",
    "status": "filtered",
    "title": "[경영지원본부] 교육문화팀 교육 담당자 (계약직) (근무지: 제주본사)"
@@ -2093,7 +2093,7 @@
   "넥슨|6706": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터] 던전 콘텐츠 이펙트 디자이너 (근무지: 제주본사)"
@@ -2101,7 +2101,7 @@
   "넥슨|6781": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 애니메이터)",
    "status": "filtered",
    "title": "[던전앤파이터] 3D 애니메이터 (근무지: 제주본사)"
@@ -2109,7 +2109,7 @@
   "넥슨|7238": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[던파클래식] 서버 프로그래머 (근무지: 서울지사)"
@@ -2117,7 +2117,7 @@
   "넥슨|7286": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터] 캐릭터 2D이펙트 디자이너 (근무지: 제주본사)"
@@ -2125,7 +2125,7 @@
   "넥슨|8423": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 인재풀)",
    "status": "filtered",
    "title": "[민트로켓] 인재풀 모집(직무 무관)"
@@ -2133,7 +2133,7 @@
   "넥슨|8833": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: artist)",
    "status": "filtered",
    "title": "[액션아트실] Technical Artist (근무지: 서울지사)"
@@ -2149,7 +2149,7 @@
   "넥슨|8996": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[마비노기 모바일] 연구 개발 프로그래머"
@@ -2173,7 +2173,7 @@
   "넥슨|9146": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던파클래식] 2D 도트 디자이너 (근무지: 서울지사)"
@@ -2181,7 +2181,7 @@
   "넥슨|9291": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 일러스트)",
    "status": "filtered",
    "title": "[던전앤파이터] (캐릭터)원화/일러스트 (근무지: 제주본사)"
@@ -2189,7 +2189,7 @@
   "넥슨|9415": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시스템 기획자)",
    "status": "filtered",
    "title": "[Overkill] 시니어 시스템 기획자 (근무지: 제주본사)"
@@ -2197,7 +2197,7 @@
   "넥슨|9416": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 7년 이상: 7년 이상의 UI/UX 기획 업무 이력이 있으신 분",
    "status": "filtered",
    "title": "[Overkill] UI/UX 기획자 (근무지: 제주본사)"
@@ -2205,7 +2205,7 @@
   "넥슨|9424": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던파모바일2D] 2D 도트 아바타 디자이너 (근무지: 서울지사)"
@@ -2221,7 +2221,7 @@
   "넥슨|9739": {
    "attempts": 0,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 모델러)",
    "status": "filtered",
    "title": "[슈터본부] 오버워치 하드서페이스 모델러"
@@ -2229,7 +2229,7 @@
   "넥슨|9762": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[프로젝트 BB] 픽셀아티스트"
@@ -2237,7 +2237,7 @@
   "넥슨|9763": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[프로젝트 BB] 캐릭터 컨셉 아티스트"
@@ -2245,7 +2245,7 @@
   "넥슨|9764": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[프로젝트 BB] 배경 컨셉 아티스트"
@@ -2253,7 +2253,7 @@
   "넥슨|9766": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[프로젝트 BB] 테크니컬 아티스트"
@@ -2261,7 +2261,7 @@
   "넥슨|9767": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[프로젝트 BB] 이펙트 아티스트"
@@ -2269,7 +2269,7 @@
   "넥슨|9768": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 관련 업무 경험 3년 이상",
    "status": "filtered",
    "title": "[프로젝트 BB] 월드빌더"
@@ -2285,7 +2285,7 @@
   "넥슨|9770": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[프로젝트 BB] UI/UX 디자이너"
@@ -2293,7 +2293,7 @@
   "넥슨|9771": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 관련 업무 경력 3년 이상이신 분(또는 그에 준하는 실력을 갖추신 분)",
    "status": "filtered",
    "title": "[프로젝트 BB] 생활 콘텐츠 기획자"
@@ -2301,7 +2301,7 @@
   "넥슨|9772": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 관련 업무 경력 3년 이상인 분(또는 그에 준하는 실력을 갖춘 분)",
    "status": "filtered",
    "title": "[프로젝트 BB] 전투 콘텐츠 기획자"
@@ -2309,7 +2309,7 @@
   "넥슨|9773": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 5년 이상: 관련 업무 경력 5년 이상인 분",
    "status": "filtered",
    "title": "[프로젝트 BB] AI 프로덕트 매니저"
@@ -2333,7 +2333,7 @@
   "넥슨|9911": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 라이브 서비스 중인 게임에서 3년 이상의 실무 경험을 갖추신 분",
    "status": "filtered",
    "title": "[마비노기 모바일] 해외 라이브 서비스 기획자"
@@ -2341,7 +2341,7 @@
   "넥슨|9922": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[메이플스토리 PC] UI 디자이너"
@@ -2349,7 +2349,7 @@
   "넥슨|9958": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[Overkill] 시니어 서버 프로그래머 (근무지: 서울지사)"
@@ -2357,7 +2357,7 @@
   "넥슨|9966": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 7년 이상: 7년 이상의 UI/UX 기획 업무 이력이 있으신 분",
    "status": "filtered",
    "title": "[Overkill] UI/UX 기획자 (근무지: 서울지사)"
@@ -2365,7 +2365,7 @@
   "넥슨|9988": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[프로젝트DL] 서버 프로그래머 (근무지: 서울지사)"
@@ -2373,7 +2373,7 @@
   "넥슨|9996": {
    "attempts": 0,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 컨텐츠 기획자)",
    "status": "filtered",
    "title": "[프로젝트DL] 게임 시스템/컨텐츠 기획자 (근무지: 서울지사)"
@@ -2381,7 +2381,7 @@
   "넥슨코리아|10009": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 경력 3년 이상의 게임 던전 또는 레벨 기획 경험이 있으신 분",
    "status": "filtered",
    "title": "[프로젝트DL] 던전(제작) 기획자 (근무지: 서울지사)"
@@ -2389,7 +2389,7 @@
   "넥슨코리아|10013": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 7년 이상: 캐릭터 또는 몬스터 기획 관련 경력 7년 이상을 보유하신 분",
    "status": "filtered",
    "title": "[프로젝트DL] 캐릭터/몬스터 기획자 (근무지: 서울지사)"
@@ -2397,7 +2397,7 @@
   "넥슨코리아|10014": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 7년 이상: 레벨 디자인 관련 경력 7년 이상을 보유하신 분",
    "status": "filtered",
    "title": "[프로젝트DL] 레벨 기획자 (근무지: 서울지사)"
@@ -2405,7 +2405,7 @@
   "넥슨코리아|10016": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[프로젝트DL] 던전/전투 클라이언트 프로그래머 (근무지: 서울지사)"
@@ -2413,7 +2413,7 @@
   "넥슨코리아|10019": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[프로젝트DL] UI 컨텐츠 클라이언트 프로그래머 (근무지: 서울지사)"
@@ -2421,7 +2421,7 @@
   "넥슨코리아|10020": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[프로젝트DL] 최적화/보안 클라이언트 프로그래머 (근무지: 서울지사)"
@@ -2429,7 +2429,7 @@
   "넥슨코리아|10021": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[프로젝트DL] 빌드/툴/시스템 클라이언트 프로그래머 (근무지: 서울지사)"
@@ -2437,7 +2437,7 @@
   "넥슨코리아|10022": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시나리오)",
    "status": "filtered",
    "title": "[던파클래식] 게임 시나리오 기획자 (근무지: 서울지사)"
@@ -2445,7 +2445,7 @@
   "넥슨코리아|10023": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 캐릭터 기획)",
    "status": "filtered",
    "title": "[던파클래식] 캐릭터 기획자 (근무지: 서울지사)"
@@ -2453,7 +2453,7 @@
   "넥슨코리아|10024": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 컨텐츠 기획자)",
    "status": "filtered",
    "title": "[던파클래식] 컨텐츠 기획자 (근무지: 서울지사)"
@@ -2461,7 +2461,7 @@
   "넥슨코리아|10025": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 파밍)",
    "status": "filtered",
    "title": "[던파클래식] 아이템/파밍 기획자 (근무지: 서울지사)"
@@ -2469,7 +2469,7 @@
   "넥슨코리아|10026": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 라이브서비스)",
    "status": "filtered",
    "title": "[던파클래식] 라이브서비스 기획자 (근무지: 서울지사)"
@@ -2485,7 +2485,7 @@
   "넥슨코리아|10038": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 5년 이상: 5년 이상 웹/모바일 서비스 기획 실무 경험을 보유하신 분",
    "status": "filtered",
    "title": "[슈터본부] 슈터플랫폼실 웹서비스 기획자"
@@ -2501,7 +2501,7 @@
   "넥슨코리아|10076": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: ua실)",
    "status": "filtered",
    "title": "[플랫폼본부] UA실 UA 매니저"
@@ -2533,7 +2533,7 @@
   "넥슨코리아|10105": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 엔지니어)",
    "status": "filtered",
    "title": "[슈터본부] 슈터플랫폼실 웹 애플리케이션 엔지니어"
@@ -2557,7 +2557,7 @@
   "넥슨코리아|10197": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 경력 3년 이상의 실무 경험을 보유하신 분",
    "status": "filtered",
    "title": "[Overkill] 개발PM (근무지: 제주본사)"
@@ -2565,7 +2565,7 @@
   "넥슨코리아|10212": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[FC그룹] FC개발실 UI 디자이너"
@@ -2589,7 +2589,7 @@
   "넥슨코리아|10237": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[전략분석실] 데이터분석가 (근무지: 제주본사)"
@@ -2597,7 +2597,7 @@
   "넥슨코리아|10239": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 모델러)",
    "status": "filtered",
    "title": "[프로젝트 BB] 배경모델러"
@@ -2605,7 +2605,7 @@
   "넥슨코리아|10242": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 8년 이상: 게임, 컨설팅, 전략 기획 등 관련 분야에서 8년 이상 경험하신 분",
    "status": "filtered",
    "title": "[개발전략지원실] Senior CEO Staff (근무지: 서울지사)"
@@ -2621,7 +2621,7 @@
   "넥슨코리아|10245": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 로컬라이제이션)",
    "status": "filtered",
    "title": "[해외전략본부] 해외라이브OPS실 서브컬쳐 게임 로컬라이제이션(영어)"
@@ -2629,7 +2629,7 @@
   "넥슨코리아|10249": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시스템 기획자)",
    "status": "filtered",
    "title": "[프로젝트BB] 시스템 기획자"
@@ -2637,7 +2637,7 @@
   "넥슨코리아|10258": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 로컬라이제이션)",
    "status": "filtered",
    "title": "[해외전략본부] 해외라이브OPS실 로컬라이제이션 코디네이터(영어)"
@@ -2645,7 +2645,7 @@
   "넥슨코리아|10260": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 애니메이터)",
    "status": "filtered",
    "title": "[AA 스튜디오] 스파인 애니메이터"
@@ -2653,7 +2653,7 @@
   "넥슨코리아|10263": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[빈딕투스: 디파잉 페이트] 서버 프로그래머"
@@ -2669,7 +2669,7 @@
   "넥슨코리아|10266": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[마비노기 모바일] 이펙트 아티스트"
@@ -2757,7 +2757,7 @@
   "넥슨코리아|10291": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던파모바일2D] 던전앤파이터 UI 디자이너 (근무지:서울지사)"
@@ -2773,7 +2773,7 @@
   "넥슨코리아|10294": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 모델러)",
    "status": "filtered",
    "title": "[던전앤파이터] 3D 캐릭터모델러 (근무지 : 제주본사)"
@@ -2781,7 +2781,7 @@
   "넥슨코리아|10297": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던파모바일2D] 2D 도트 컨텐츠 디자이너 (근무지: 서울지사)"
@@ -2789,7 +2789,7 @@
   "넥슨코리아|10298": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던파모바일2D] 2D 도트 몬스터 디자이너 (근무지: 서울지사)"
@@ -2797,7 +2797,7 @@
   "넥슨코리아|10299": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던파모바일2D] 2D 이펙트 디자이너 (근무지: 서울지사)"
@@ -2805,7 +2805,7 @@
   "넥슨코리아|10305": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 파밍)",
    "status": "filtered",
    "title": "[Overkill] 성장/파밍 기획자 (근무지: 서울지사)"
@@ -2821,7 +2821,7 @@
   "넥슨코리아|10313": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[프로젝트DL] UI/UX 디자이너 (근무지: 서울지사)"
@@ -2829,7 +2829,7 @@
   "넥슨코리아|10316": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[Overkill] 언리얼엔진 프로그래머 (근무지: 서울지사)"
@@ -2837,7 +2837,7 @@
   "넥슨코리아|10317": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시나리오)",
    "status": "filtered",
    "title": "[Overkill] 게임시나리오 기획자 (근무지: 제주본사)"
@@ -2845,7 +2845,7 @@
   "넥슨코리아|10319": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시나리오)",
    "status": "filtered",
    "title": "[Overkill] 게임시나리오 기획자 (근무지: 서울지사)"
@@ -2893,7 +2893,7 @@
   "넥슨코리아|10330": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 월드 빌더)",
    "status": "filtered",
    "title": "[낙원: LAST PARADISE] 월드 빌더"
@@ -2957,7 +2957,7 @@
   "넥슨코리아|10362": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 엔지니어)",
    "status": "filtered",
    "title": "[인프라기술실] 네트워크 엔지니어 (근무지: 서울지사)"
@@ -2989,7 +2989,7 @@
   "넥슨코리아|10421": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 애니메이터)",
    "status": "filtered",
    "title": "[빈딕투스: 디파잉 페이트] 연출 애니메이터"
@@ -2997,7 +2997,7 @@
   "넥슨코리아|10425": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시나리오)",
    "status": "filtered",
    "title": "[프로젝트BB] 시나리오 기획자"
@@ -3029,7 +3029,7 @@
   "넥슨코리아|10442": {
    "attempts": 0,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 게임 운영 서비스 또는 게임 커뮤니티 운영 경험을 3년 이상 보유하신 분",
    "status": "filtered",
    "title": "[해외전략본부] 글로벌 라이브 서비스 담당자"
@@ -3045,7 +3045,7 @@
   "넥슨코리아|10457": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 일러스트)",
    "status": "filtered",
    "title": "[던파클래식] 일러스트레이터 (근무지: 서울지사)"
@@ -3053,7 +3053,7 @@
   "넥슨코리아|10458": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 엔지니어)",
    "status": "filtered",
    "title": "[기술본부] 클라우드 시스템 엔지니어"
@@ -3085,7 +3085,7 @@
   "넥슨코리아|10462": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[빈딕투스: 디파잉 페이트] 사운드 디자이너"
@@ -3093,7 +3093,7 @@
   "넥슨코리아|10463": {
    "attempts": 0,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: legal)",
    "status": "filtered",
    "title": "[ 대표이사직속] Legal Counsel (근무지: 서울 지점)"
@@ -3109,7 +3109,7 @@
   "넥슨코리아|10481": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[AI본부] AI Hub실 AI Context 엔지니어 (LLM, RAG / 컨텍스트 데이터 분석)"
@@ -3125,7 +3125,7 @@
   "넥슨코리아|10516": {
    "attempts": 0,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[미디어실] 사운드 디자이너 (근무지: 제주본사)"
@@ -3141,7 +3141,7 @@
   "넥슨코리아|10518": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[빈딕투스: 디파잉 페이트] 이펙트 아티스트"
@@ -3149,7 +3149,7 @@
   "넥슨코리아|10548": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 애니메이터)",
    "status": "filtered",
    "title": "[블루아카이브] 2D 스파인 애니메이터"
@@ -3165,7 +3165,7 @@
   "넥슨코리아|10556": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 밸런스)",
    "status": "filtered",
    "title": "[빈딕투스: 디파잉 페이트] 밸런스 기획자"
@@ -3173,7 +3173,7 @@
   "넥슨코리아|10557": {
    "attempts": 0,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 5년 이상: 게임 프로젝트 개발PM 포지션으로 5년이상 업무를 수행하신 분",
    "status": "filtered",
    "title": "[PM실] 신규 프로젝트 개발 PM (근무지: 서울지사)"
@@ -3189,7 +3189,7 @@
   "넥슨코리아|10598": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 5년 이상: 사업개발 또는 서비스 기획 경력이 5년 이상이신 분",
    "status": "filtered",
    "title": "[미디어커넥티드본부] 크리에이터 서비스 사업개발 담당자"
@@ -3197,7 +3197,7 @@
   "넥슨코리아|10599": {
    "attempts": 0,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "고용형태: 계약",
    "status": "filtered",
    "title": "[메이플스토리] R&D 프로젝트 기획자 (계약직)"
@@ -3205,7 +3205,7 @@
   "넥슨코리아|10600": {
    "attempts": 0,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "고용형태: 계약",
    "status": "filtered",
    "title": "[빅게임본부] 게임검증실 UX 분석가 (계약직)"
@@ -3213,7 +3213,7 @@
   "넥슨코리아|10616": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 영상)",
    "status": "filtered",
    "title": "[미디어커넥티드본부] 미디어실 모션그래퍼(영상 기획/제작)"
@@ -3221,7 +3221,7 @@
   "넥슨코리아|10619": {
    "attempts": 0,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 원화)",
    "status": "filtered",
    "title": "[AI본부] 캐주얼 스타일 캐릭터 원화 어시스턴트 (인턴)"
@@ -3229,7 +3229,7 @@
   "넥슨코리아|10637": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 마케팅)",
    "status": "filtered",
    "title": "[슈터본부] AG시너지실 서든어택 마케팅 담당자"
@@ -3237,7 +3237,7 @@
   "넥슨코리아|10638": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 4년 이상: Maya 기반 캐릭터 리깅 및 바인딩 경험 4년 이상이신 분",
    "status": "filtered",
    "title": "[슈터본부] 오버워치 리거"
@@ -3253,7 +3253,7 @@
   "넥슨코리아|10676": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 컨텐츠 기획자)",
    "status": "filtered",
    "title": "[던파모바일2D] 던전/몬스터 컨텐츠 기획자 (근무지: 서울지사)"
@@ -3261,7 +3261,7 @@
   "넥슨코리아|10677": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[던파모바일2D] 캐릭터기획자 (근무지: 서울지사)"
@@ -3269,7 +3269,7 @@
   "넥슨코리아|10678": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시나리오)",
    "status": "filtered",
    "title": "[던파모바일2D] 시나리오/퀘스트 기획자 (근무지: 서울지사)"
@@ -3277,7 +3277,7 @@
   "넥슨코리아|10679": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[던파모바일2D] 게임 경제/유료화 기획자 (근무지: 서울지사)"
@@ -3285,7 +3285,7 @@
   "넥슨코리아|10680": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시스템 기획자)",
    "status": "filtered",
    "title": "[던파모바일2D] 게임시스템 기획자 (근무지: 서울지사)"
@@ -3293,7 +3293,7 @@
   "넥슨코리아|10681": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 파밍)",
    "status": "filtered",
    "title": "[던파모바일2D] 코어 및 파밍 컨텐츠 기획 담당자 (근무지: 서울지사)"
@@ -3301,7 +3301,7 @@
   "넥슨코리아|10682": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 밸런스)",
    "status": "filtered",
    "title": "[던파모바일2D] 코어 및 파밍 밸런스 기획 담당자 (근무지: 서울지사)"
@@ -3309,7 +3309,7 @@
   "넥슨코리아|10683": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[던파모바일2D] 클라이언트 프로그래머 (근무지: 서울지사)"
@@ -3317,7 +3317,7 @@
   "넥슨코리아|10686": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[빅게임본부] 게임검증실 UI/UX 기획자 (인턴)"
@@ -3325,7 +3325,7 @@
   "넥슨코리아|10687": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 애니메이터)",
    "status": "filtered",
    "title": "[던전앤파이터: 아라드] 연출 애니메이터"
@@ -3333,7 +3333,7 @@
   "넥슨코리아|10688": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시나리오)",
    "status": "filtered",
    "title": "[RX 스튜디오] 시나리오 연출가(계약직)"
@@ -3349,7 +3349,7 @@
   "넥슨코리아|10699": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[블루아카이브] UI 아티스트"
@@ -3357,7 +3357,7 @@
   "넥슨코리아|10700": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 모델러)",
    "status": "filtered",
    "title": "[빅게임본부] 프로덕션실 Generative AI 캐릭터 모델러 (계약직)"
@@ -3365,7 +3365,7 @@
   "넥슨코리아|10702": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[던전앤파이터] 게임이벤트/유료화 기획자 (근무지: 제주본사)"
@@ -3373,7 +3373,7 @@
   "넥슨코리아|10703": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 컨텐츠 기획자)",
    "status": "filtered",
    "title": "[던전앤파이터] 게임 컨텐츠 기획자 (근무지: 제주본사)"
@@ -3381,7 +3381,7 @@
   "넥슨코리아|10704": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[던전앤파이터] 클라이언트 프로그래머 (근무지: 제주본사)"
@@ -3389,7 +3389,7 @@
   "넥슨코리아|10705": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 게임 기획)",
    "status": "filtered",
    "title": "[메이플스토리 PC] 게임 기획자 (계약직)"
@@ -3397,7 +3397,7 @@
   "넥슨코리아|10707": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[AI본부] 게임 도메인 AI 라벨링/평가 담당자 (인턴)"
@@ -3405,7 +3405,7 @@
   "넥슨코리아|10716": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[던전앤파이터] 서버 프로그래머 (근무지: 제주본사)"
@@ -3413,7 +3413,7 @@
   "넥슨코리아|10719": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 엔지니어)",
    "status": "filtered",
    "title": "[던전앤파이터] AI 엔지니어 (AI 기반 제작 생산성 R&D) (근무지: 제주본사)"
@@ -3421,7 +3421,7 @@
   "넥슨코리아|10736": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "[미디어커넥티드본부] 라이브 방송 스튜디오 어시스턴트 (인턴)"
@@ -3429,7 +3429,7 @@
   "넥슨코리아|10737": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "[미디어커넥티드본부] 모션캡쳐 스튜디오 어시스턴트 (인턴)"
@@ -3437,7 +3437,7 @@
   "넥슨코리아|10738": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[메이플스토리] 모바일 UI 디자이너 (계약직)"
@@ -3445,7 +3445,7 @@
   "넥슨코리아|10739": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 채용 담당)",
    "status": "filtered",
    "title": "[경영지원본부] 인재채용팀 채용 담당자 (근무지: 제주본사)"
@@ -3453,7 +3453,7 @@
   "넥슨코리아|10742": {
    "attempts": 0,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 원화)",
    "status": "filtered",
    "title": "[AI본부] 게임 아트 어시스턴트 (원화/픽셀/애니메이션)"
@@ -3461,7 +3461,7 @@
   "넥슨코리아|10744": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 개발자)",
    "status": "filtered",
    "title": "[플랫폼본부] 플랫폼코어실 계정 인증 서버 개발자 (계약직)"
@@ -3469,7 +3469,7 @@
   "넥슨코리아|10756": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터: 아라드] 던전 레벨 디자이너 (계약직)"
@@ -3477,7 +3477,7 @@
   "넥슨코리아|10760": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[슈터본부] 슈터플랫폼실 UI/UX 디자이너"
@@ -3485,7 +3485,7 @@
   "넥슨코리아|10762": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "",
    "status": "sent",
    "title": "[빅게임본부] 게임검증실 게임 경험 분석가 (인턴)"
@@ -3493,7 +3493,7 @@
   "넥슨코리아|10766": {
    "attempts": 0,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 엔지니어)",
    "status": "filtered",
    "title": "[AI본부] 모노레이크실 데이터 플랫폼 엔지니어 (계약직)"
@@ -3501,7 +3501,7 @@
   "넥슨코리아|10769": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 원화)",
    "status": "filtered",
    "title": "[던전앤파이터] 배경원화가 (근무지: 제주본사)"
@@ -3509,7 +3509,7 @@
   "넥슨코리아|10770": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터] 2D 컨텐츠 도트 디자이너 (근무지: 제주본사)"
@@ -3517,7 +3517,7 @@
   "넥슨코리아|10771": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터] UI 디자이너 (근무지: 제주본사)"
@@ -3525,7 +3525,7 @@
   "넥슨코리아|10772": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터] 2D 배경 도트 디자이너 (근무지: 제주본사)"
@@ -3533,7 +3533,7 @@
   "넥슨코리아|10773": {
    "attempts": 0,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터] 2D 아바타 도트 디자이너 (근무지: 제주본사)"
@@ -3541,7 +3541,7 @@
   "넥슨코리아|10776": {
    "attempts": 0,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "고용형태: 계약",
    "status": "filtered",
    "title": "[경영지원본부] 교육문화팀 교육 담당자 (계약직) (근무지: 제주본사)"
@@ -3549,7 +3549,7 @@
   "넥슨코리아|6706": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터] 던전 콘텐츠 이펙트 디자이너 (근무지: 제주본사)"
@@ -3557,7 +3557,7 @@
   "넥슨코리아|6781": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 애니메이터)",
    "status": "filtered",
    "title": "[던전앤파이터] 3D 애니메이터 (근무지: 제주본사)"
@@ -3565,7 +3565,7 @@
   "넥슨코리아|7238": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[던파클래식] 서버 프로그래머 (근무지: 서울지사)"
@@ -3573,7 +3573,7 @@
   "넥슨코리아|7286": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던전앤파이터] 캐릭터 2D이펙트 디자이너 (근무지: 제주본사)"
@@ -3581,7 +3581,7 @@
   "넥슨코리아|8423": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 인재풀)",
    "status": "filtered",
    "title": "[민트로켓] 인재풀 모집(직무 무관)"
@@ -3589,7 +3589,7 @@
   "넥슨코리아|8833": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: artist)",
    "status": "filtered",
    "title": "[액션아트실] Technical Artist (근무지: 서울지사)"
@@ -3605,7 +3605,7 @@
   "넥슨코리아|8996": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[마비노기 모바일] 연구 개발 프로그래머"
@@ -3629,7 +3629,7 @@
   "넥슨코리아|9146": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던파클래식] 2D 도트 디자이너 (근무지: 서울지사)"
@@ -3637,7 +3637,7 @@
   "넥슨코리아|9291": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 일러스트)",
    "status": "filtered",
    "title": "[던전앤파이터] (캐릭터)원화/일러스트 (근무지: 제주본사)"
@@ -3645,7 +3645,7 @@
   "넥슨코리아|9415": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 시스템 기획자)",
    "status": "filtered",
    "title": "[Overkill] 시니어 시스템 기획자 (근무지: 제주본사)"
@@ -3653,7 +3653,7 @@
   "넥슨코리아|9416": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 7년 이상: 7년 이상의 UI/UX 기획 업무 이력이 있으신 분",
    "status": "filtered",
    "title": "[Overkill] UI/UX 기획자 (근무지: 제주본사)"
@@ -3661,7 +3661,7 @@
   "넥슨코리아|9424": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[던파모바일2D] 2D 도트 아바타 디자이너 (근무지: 서울지사)"
@@ -3677,7 +3677,7 @@
   "넥슨코리아|9739": {
    "attempts": 0,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 모델러)",
    "status": "filtered",
    "title": "[슈터본부] 오버워치 하드서페이스 모델러"
@@ -3685,7 +3685,7 @@
   "넥슨코리아|9762": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[프로젝트 BB] 픽셀아티스트"
@@ -3693,7 +3693,7 @@
   "넥슨코리아|9763": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[프로젝트 BB] 캐릭터 컨셉 아티스트"
@@ -3701,7 +3701,7 @@
   "넥슨코리아|9764": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[프로젝트 BB] 배경 컨셉 아티스트"
@@ -3709,7 +3709,7 @@
   "넥슨코리아|9766": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[프로젝트 BB] 테크니컬 아티스트"
@@ -3717,7 +3717,7 @@
   "넥슨코리아|9767": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 아티스트)",
    "status": "filtered",
    "title": "[프로젝트 BB] 이펙트 아티스트"
@@ -3725,7 +3725,7 @@
   "넥슨코리아|9768": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 관련 업무 경험 3년 이상",
    "status": "filtered",
    "title": "[프로젝트 BB] 월드빌더"
@@ -3741,7 +3741,7 @@
   "넥슨코리아|9770": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[프로젝트 BB] UI/UX 디자이너"
@@ -3749,7 +3749,7 @@
   "넥슨코리아|9771": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 관련 업무 경력 3년 이상이신 분(또는 그에 준하는 실력을 갖추신 분)",
    "status": "filtered",
    "title": "[프로젝트 BB] 생활 콘텐츠 기획자"
@@ -3757,7 +3757,7 @@
   "넥슨코리아|9772": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 관련 업무 경력 3년 이상인 분(또는 그에 준하는 실력을 갖춘 분)",
    "status": "filtered",
    "title": "[프로젝트 BB] 전투 콘텐츠 기획자"
@@ -3765,7 +3765,7 @@
   "넥슨코리아|9773": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 5년 이상: 관련 업무 경력 5년 이상인 분",
    "status": "filtered",
    "title": "[프로젝트 BB] AI 프로덕트 매니저"
@@ -3789,7 +3789,7 @@
   "넥슨코리아|9911": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 3년 이상: 라이브 서비스 중인 게임에서 3년 이상의 실무 경험을 갖추신 분",
    "status": "filtered",
    "title": "[마비노기 모바일] 해외 라이브 서비스 기획자"
@@ -3797,7 +3797,7 @@
   "넥슨코리아|9922": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 디자이너)",
    "status": "filtered",
    "title": "[메이플스토리 PC] UI 디자이너"
@@ -3805,7 +3805,7 @@
   "넥슨코리아|9958": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[Overkill] 시니어 서버 프로그래머 (근무지: 서울지사)"
@@ -3813,7 +3813,7 @@
   "넥슨코리아|9966": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "자격요건 7년 이상: 7년 이상의 UI/UX 기획 업무 이력이 있으신 분",
    "status": "filtered",
    "title": "[Overkill] UI/UX 기획자 (근무지: 서울지사)"
@@ -3829,7 +3829,7 @@
   "넥슨코리아|9988": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 프로그래머)",
    "status": "filtered",
    "title": "[프로젝트DL] 서버 프로그래머 (근무지: 서울지사)"
@@ -3837,7 +3837,7 @@
   "넥슨코리아|9996": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: 컨텐츠 기획자)",
    "status": "filtered",
    "title": "[프로젝트DL] 게임 시스템/컨텐츠 기획자 (근무지: 서울지사)"
@@ -7637,7 +7637,7 @@
   "버킷플레이스|249043": {
    "attempts": 0,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "reason": "직무 제외 (제목: marketing)",
    "status": "filtered",
    "title": "CRM Marketing Operator (계약직)"
