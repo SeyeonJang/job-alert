@@ -4,7 +4,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 10
+   "last_count": 7
   },
   "AB180": {
    "fail_streak": 2,
@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 37,
+   "fail_streak": 38,
    "initialized": true,
    "last_count": 7
   },
@@ -21,7 +21,7 @@
    "adapter": "naver",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 15
+   "last_count": 18
   },
   "네이버페이": {
    "adapter": "naver",
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "initialized": true,
    "last_count": 123
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "initialized": true,
    "last_count": 123
   },
@@ -51,7 +51,7 @@
    "adapter": "greenhouse",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 48
+   "last_count": 49
   },
   "무신사": {
    "adapter": "greeting",
@@ -87,13 +87,13 @@
    "adapter": "ably",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 37
+   "last_count": 36
   },
   "여기어때컴퍼니": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 23
+   "last_count": 21
   },
   "와드(캐치테이블)": {
    "adapter": "greeting",
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 27,
+   "fail_streak": 28,
    "initialized": true,
    "last_count": 25
   },
@@ -134,7 +134,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 45
+   "last_count": 43
   },
   "컬리": {
    "adapter": "greeting",
@@ -152,7 +152,7 @@
    "adapter": "toss",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 260
+   "last_count": 259
   },
   "힐링페이퍼(강남언니)": {
    "adapter": "greeting",
@@ -922,6 +922,14 @@
    "status": "sent",
    "title": "[NAVER CLOUD] 네이버 클라우드 플랫폼(NCP) IaaS/AI Factory 상품 기획 (경력)"
   },
+  "네이버|30005794": {
+   "attempts": 0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "reason": "",
+   "status": "sent",
+   "title": "[NAVER] 헬스케어 기획/개발 전문가 집중 영입"
+  },
   "네이버|30005798": {
    "attempts": 0,
    "first_seen": "2026-12-08",
@@ -969,6 +977,22 @@
    "reason": "직무 제외 (제목: video)",
    "status": "filtered",
    "title": "[네이버웹툰] 글로벌 웹툰 Creative Video 제작 (체험형 인턴)"
+  },
+  "네이버|30005852": {
+   "attempts": 0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "reason": "직무 제외 (제목: 센터)",
+   "status": "filtered",
+   "title": "[NAVER] 스마트스토어 판매자센터 운영 (계약)"
+  },
+  "네이버|30005854": {
+   "attempts": 0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "reason": "직무 제외 (제목: 보안)",
+   "status": "filtered",
+   "title": "[NAVER CLOUD] 보안 사업 개발 및 전략 리드 (경력)"
   },
   "넥슨|10009": {
    "attempts": 0,
@@ -4434,6 +4458,14 @@
    "status": "filtered",
    "title": "Design Engineer - 디자인 시스템"
   },
+  "당근|7804386003": {
+   "attempts": 0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "reason": "자격요건 3년 이상: 3년 이상의 IT 서비스 운영 정책 수립 및 관리 경험이 있는 분",
+   "status": "filtered",
+   "title": "Operations Manager - 서비스 운영"
+  },
   "당근|7980543003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -7642,6 +7674,14 @@
    "status": "filtered",
    "title": "CRM Marketing Operator (계약직)"
   },
+  "버킷플레이스|249195": {
+   "attempts": 0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "reason": "직무 제외 (제목: 재무)",
+   "status": "filtered",
+   "title": "재무/자금 담당자 (계약직)"
+  },
   "버킷플레이스|94033": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -9577,6 +9617,14 @@
    "reason": "직무 제외 (직군: marketing)",
    "status": "filtered",
    "title": "어필리에이트 어시스턴트 (3개월 인턴)"
+  },
+  "와드(캐치테이블)|249235": {
+   "attempts": 0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "reason": "경력 5년 이상",
+   "status": "filtered",
+   "title": "Product Manager (Search & Discovery)"
   },
   "와드(캐치테이블)|75705": {
    "attempts": 0,
@@ -13378,6 +13426,14 @@
    "status": "filtered",
    "title": "Executive Assistant"
   },
+  "토스|6118752003": {
+   "attempts": 0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "reason": "직무 제외 (제목: engineer)",
+   "status": "filtered",
+   "title": "ML Engineer"
+  },
   "토스|6215740003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -13565,7 +13621,7 @@
   "토스|6523293003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-21",
    "reason": "직무 제외 (제목: recruiting)",
    "status": "filtered",
    "title": "Recruiting Assistant"
@@ -14209,6 +14265,14 @@
    "reason": "직무 제외 (제목: compliance)",
    "status": "filtered",
    "title": "Compliance Manager (모니터링/점검)"
+  },
+  "토스|7652169003": {
+   "attempts": 0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "reason": "직무 제외 (제목: privacy)",
+   "status": "filtered",
+   "title": "Privacy Manager (Global)"
   },
   "토스|7657378003": {
    "attempts": 0,
@@ -16306,6 +16370,14 @@
    "status": "filtered",
    "title": "Security Operations Assistant"
   },
+  "토스|8239906003": {
+   "attempts": 0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "reason": "직무 제외 (직군: ux)",
+   "status": "filtered",
+   "title": "User Interview Assistant"
+  },
   "힐링페이퍼(강남언니)|10053": {
    "attempts": 0,
    "first_seen": "2026-10-21",
@@ -16895,6 +16967,7 @@
   "네이버|[naver cloud] defense frontier 방산 사업개발 (경력)": "2026-11-05",
   "네이버|[naver cloud] 네이버 클라우드 플랫폼(ncp) iaas/ai factory 상품 기획 (경력)": "2026-12-10",
   "네이버|[naver] 2027 naver 동계 인턴십 : business 트랙": "2026-11-13",
+  "네이버|[naver] 헬스케어 기획/개발 전문가 집중 영입": "2026-12-21",
   "네이버|[네이버웹툰] byus product lead (경력)": "2026-11-24",
   "네이버|[네이버웹툰] cuts make 기획 (체험형 인턴)": "2026-11-30",
   "네이버|[네이버웹툰] 글로벌웹툰 콘텐츠 기획/운영 (체험형 인턴)": "2026-11-24",
