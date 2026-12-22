@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 39,
+   "fail_streak": 40,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 5,
+   "fail_streak": 6,
    "initialized": true,
    "last_count": 123
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 5,
+   "fail_streak": 6,
    "initialized": true,
    "last_count": 123
   },
@@ -57,7 +57,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 103
+   "last_count": 100
   },
   "백패커": {
    "adapter": "greeting",
@@ -75,13 +75,13 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 63
+   "last_count": 61
   },
   "아모레퍼시픽": {
    "adapter": "successfactors",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 16
+   "last_count": 18
   },
   "에이블리": {
    "adapter": "ably",
@@ -99,13 +99,13 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 44
+   "last_count": 42
   },
   "카카오": {
    "adapter": "kakao",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 15
+   "last_count": 17
   },
   "카카오게임즈": {
    "adapter": "greeting",
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 29,
+   "fail_streak": 30,
    "initialized": true,
    "last_count": 25
   },
@@ -134,7 +134,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 43
+   "last_count": 42
   },
   "컬리": {
    "adapter": "greeting",
@@ -152,7 +152,7 @@
    "adapter": "toss",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 259
+   "last_count": 258
   },
   "힐링페이퍼(강남언니)": {
    "adapter": "greeting",
@@ -4253,7 +4253,7 @@
   "당근|6589282003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "reason": "직무 제외 (제목: designer)",
    "status": "filtered",
    "title": "Brand Designer (계약직) - 브랜딩 (서비스 브랜딩 & UI)"
@@ -7925,7 +7925,7 @@
   "아모레퍼시픽|1367072066": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-12-22",
    "reason": "",
    "status": "sent",
    "title": "[경력] '26년 AMOREPACIFIC 경력채용_글로벌 GTM 담당"
@@ -7933,7 +7933,7 @@
   "아모레퍼시픽|1367072566": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-12-22",
    "reason": "",
    "status": "sent",
    "title": "[경력] '26년 AMOREPACIFIC 경력채용_글로벌 커머셜 담당"
@@ -9921,6 +9921,22 @@
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "카카오 선물하기 멀티IP CM_어시스턴트"
+  },
+  "카카오|P-14620": {
+   "attempts": 0,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "reason": "고용형태: 어시스턴트",
+   "status": "filtered",
+   "title": "카카오 메이커스 콘텐츠_어시스턴트"
+  },
+  "카카오|P-14622": {
+   "attempts": 0,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "reason": "직무 제외 (제목: md)",
+   "status": "filtered",
+   "title": "카카오메이커스 MD_어시스턴트"
   },
   "카카오게임즈|151266": {
    "attempts": 0,
@@ -14065,6 +14081,14 @@
    "reason": "고용형태: 계약",
    "status": "filtered",
    "title": "Product Operations Specialist (Community)"
+  },
+  "토스|7538581003": {
+   "attempts": 0,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "reason": "직무 제외 (제목: 총무)",
+   "status": "filtered",
+   "title": "Contract Specialist(자동차 총무)"
   },
   "토스|7545902003": {
    "attempts": 0,
