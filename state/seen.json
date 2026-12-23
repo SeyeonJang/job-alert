@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 42,
+   "fail_streak": 43,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 8,
+   "fail_streak": 9,
    "initialized": true,
    "last_count": 123
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 8,
+   "fail_streak": 9,
    "initialized": true,
    "last_count": 123
   },
@@ -51,7 +51,7 @@
    "adapter": "greenhouse",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 49
+   "last_count": 48
   },
   "무신사": {
    "adapter": "greeting",
@@ -69,7 +69,7 @@
    "adapter": "banksalad",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 23
+   "last_count": 27
   },
   "버킷플레이스": {
    "adapter": "greeting",
@@ -87,7 +87,7 @@
    "adapter": "ably",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 36
+   "last_count": 37
   },
   "여기어때컴퍼니": {
    "adapter": "greeting",
@@ -105,17 +105,17 @@
    "adapter": "kakao",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 17
+   "last_count": 16
   },
   "카카오게임즈": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 1
+   "last_count": 2
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 32,
+   "fail_streak": 33,
    "initialized": true,
    "last_count": 25
   },
@@ -140,7 +140,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 73
+   "last_count": 72
   },
   "크림": {
    "adapter": "naver",
@@ -152,13 +152,13 @@
    "adapter": "toss",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 255
+   "last_count": 258
   },
   "힐링페이퍼(강남언니)": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 42
+   "last_count": 44
   }
  },
  "jobs": {
@@ -993,6 +993,14 @@
    "reason": "직무 제외 (제목: 보안)",
    "status": "filtered",
    "title": "[NAVER CLOUD] 보안 사업 개발 및 전략 리드 (경력)"
+  },
+  "네이버|30005875": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "",
+   "status": "sent",
+   "title": "[네이버웹툰] UGC 크리에이터 운영 (체험형 인턴)"
   },
   "네이버|30005877": {
    "attempts": 0,
@@ -4034,6 +4042,14 @@
    "status": "filtered",
    "title": "Account Manager - 온라인숙박영업 (계약직)"
   },
+  "놀유니버스|249508": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "고용형태: 계약",
+   "status": "filtered",
+   "title": "예술의전당 매표소 운영 담당자 (계약직)"
+  },
   "당근|4288939003": {
    "attempts": 0,
    "first_seen": "2026-11-02",
@@ -6466,6 +6482,38 @@
    "status": "filtered",
    "title": "Retail Operation Manager (무신사 스탠다드)"
   },
+  "무신사|249515": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (제목: md)",
+   "status": "filtered",
+   "title": "Beauty MD (무신사 뷰티)"
+  },
+  "무신사|249516": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (제목: md)",
+   "status": "filtered",
+   "title": "Beauty MD (글로벌 스토어)"
+  },
+  "무신사|249517": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (제목: md)",
+   "status": "filtered",
+   "title": "Buying MD (무신사 뷰티)"
+  },
+  "무신사|249542": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (제목: md)",
+   "status": "filtered",
+   "title": "글로벌 패션 MD"
+  },
   "백패커|162371": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -6658,6 +6706,14 @@
    "status": "filtered",
    "title": "Contents Marketer (계약직)"
   },
+  "뱅크샐러드|130392": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (제목: ir)",
+   "status": "filtered",
+   "title": "IR Manager (IR 매니저)"
+  },
   "뱅크샐러드|160517": {
    "attempts": 0,
    "first_seen": "2026-12-01",
@@ -6689,6 +6745,14 @@
    "reason": "경력 5년 이상",
    "status": "filtered",
    "title": "[초기멤버] Insurance Solution Coach (보험 솔루션 팀 코치)"
+  },
+  "뱅크샐러드|202278": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (제목: 재무)",
+   "status": "filtered",
+   "title": "Finance Lead (재무팀 리드)"
   },
   "뱅크샐러드|213318": {
    "attempts": 0,
@@ -6809,6 +6873,22 @@
    "reason": "경력 5년 이상",
    "status": "filtered",
    "title": "[지점장급 채용] 보험 그로스 매니저 (Growth Manager) - 신인 육성"
+  },
+  "뱅크샐러드|249458": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (제목: engineer)",
+   "status": "filtered",
+   "title": "Security Engineer (보안 엔지니어)"
+  },
+  "뱅크샐러드|91271": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (직군: 개발)",
+   "status": "filtered",
+   "title": "Business Development Manager (사업개발매니저)"
   },
   "뱅크샐러드|91288": {
    "attempts": 0,
@@ -7690,6 +7770,14 @@
    "status": "filtered",
    "title": "재무/자금 담당자 (계약직)"
   },
+  "버킷플레이스|249533": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (제목: designer)",
+   "status": "filtered",
+   "title": "AI UI Designer"
+  },
   "버킷플레이스|94033": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -8409,6 +8497,14 @@
    "reason": "직무 제외 (제목: 보건관리자)",
    "status": "filtered",
    "title": "보건관리자"
+  },
+  "에이블리|X6LUq6Tk": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "고용형태: 프리랜서",
+   "status": "filtered",
+   "title": "라이브 경매 남성 쇼호스트 (프리랜서)"
   },
   "에이블리|YRBSuTXH": {
    "attempts": 0,
@@ -10186,6 +10282,14 @@
    "status": "filtered",
    "title": "[신입] 재무회계 (별도 회계결산) 담당자 영입"
   },
+  "카카오게임즈|249531": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (제목: 영상)",
+   "status": "filtered",
+   "title": "[체험형 인턴] 영상팀 인턴 채용"
+  },
   "카카오뱅크|203574": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -11378,6 +11482,14 @@
    "status": "filtered",
    "title": "인프라 보안 엔지니어 - 네트워크 보안"
   },
+  "카카오페이|249527": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "경력 5년 이상",
+   "status": "filtered",
+   "title": "프로덕트 매니저 - AI 플랫폼"
+  },
   "카카오페이|93966": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -12273,6 +12385,14 @@
    "reason": "직무 제외 (제목: 컴플라이언스)",
    "status": "filtered",
    "title": "보안 컴플라이언스 모니터링 담당자"
+  },
+  "컬리|249490": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (제목: 마케터)",
+   "status": "filtered",
+   "title": "멤버십 CRM·그로스 마케터"
   },
   "컬리|78179": {
    "attempts": 0,
@@ -13754,6 +13874,22 @@
    "status": "filtered",
    "title": "Android Developer"
   },
+  "토스|6577193003": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "",
+   "status": "sent",
+   "title": "Corporate Strategy Manager (경영 기획)"
+  },
+  "토스|6580831003": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (제목: recruiting)",
+   "status": "filtered",
+   "title": "Data/AI Recruiting Team Leader"
+  },
   "토스|6586572003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -14597,7 +14733,7 @@
   "토스|7777423003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-23",
    "reason": "자격요건 3년 이상: 전체 증권·금융투자업의 경력 중 운영기획, 상품운영, 매매운영 직무를 최소 3년 이상 수행한 경험이 필요해요.",
    "status": "filtered",
    "title": "Equity Operations Manager (국내주식 운영관리)"
@@ -15037,7 +15173,7 @@
   "토스|7884532003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "reason": "자격요건 2년 이상: 최소 2~3년 이상의 관련 업무 경험이 필요해요.",
    "status": "filtered",
    "title": "이체/출납 도메인 운영 Manager"
@@ -16418,6 +16554,14 @@
    "status": "filtered",
    "title": "바닐라코, 디스커버리 등 고객상담 인재풀"
   },
+  "토스|8237609003": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (직군: customer)",
+   "status": "filtered",
+   "title": "Customer Hero 커머스 B2C·B2B (특별채용)"
+  },
   "토스|8238422003": {
    "attempts": 0,
    "first_seen": "2026-12-18",
@@ -16441,6 +16585,14 @@
    "reason": "직무 제외 (직군: ux)",
    "status": "filtered",
    "title": "User Interview Assistant"
+  },
+  "토스|8242261003": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (제목: 인재풀)",
+   "status": "filtered",
+   "title": "IT Admin (일반계약직) (인재풀)"
   },
   "힐링페이퍼(강남언니)|10053": {
    "attempts": 0,
@@ -16978,6 +17130,22 @@
    "status": "filtered",
    "title": "Admin & Accounting Officer - Thailand"
   },
+  "힐링페이퍼(강남언니)|249521": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "고용형태: 계약",
+   "status": "filtered",
+   "title": "[신사업] 글로벌 온라인 컨설턴트 (계약직) - 중국어"
+  },
+  "힐링페이퍼(강남언니)|249530": {
+   "attempts": 0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "reason": "직무 제외 (제목: 마케터)",
+   "status": "filtered",
+   "title": "[신사업] 영어권 마케터 (계약직)"
+  },
   "힐링페이퍼(강남언니)|5161": {
    "attempts": 0,
    "first_seen": "2026-10-21",
@@ -17042,6 +17210,7 @@
   "네이버|[naver] 헬스케어 기획/개발 전문가 집중 영입": "2026-12-21",
   "네이버|[네이버웹툰] byus product lead (경력)": "2026-11-24",
   "네이버|[네이버웹툰] cuts make 기획 (체험형 인턴)": "2026-11-30",
+  "네이버|[네이버웹툰] ugc 크리에이터 운영 (체험형 인턴)": "2026-12-23",
   "네이버|[네이버웹툰] 글로벌웹툰 콘텐츠 기획/운영 (체험형 인턴)": "2026-11-24",
   "네이버|[네이버웹툰] 출판 사업 총괄 (리드)(경력)": "2026-11-11",
   "네이버|[네이버웹툰] 캐릭터 ai 모델 기획 및 테스트 (체험형 인턴)": "2026-12-09",
@@ -17082,6 +17251,7 @@
   "카카오게임즈|[체험형 인턴] 전략기획 인턴 채용": "2026-11-04",
   "카카오뱅크|ai native 인증 서비스 기획자 (채용연계형 인턴)": "2026-11-20",
   "크림|[kream] global팀 체험형 인턴 모집": "2026-11-26",
+  "토스|corporate strategy manager (경영 기획)": "2026-12-23",
   "토스|data analyst": "2026-12-01",
   "토스|data manager (mart)": "2026-10-24",
   "토스|data scientist (ads marketplace)": "2026-12-17",
