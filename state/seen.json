@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 44,
+   "fail_streak": 45,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 10,
+   "fail_streak": 11,
    "initialized": true,
    "last_count": 123
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 10,
+   "fail_streak": 11,
    "initialized": true,
    "last_count": 123
   },
@@ -81,7 +81,7 @@
    "adapter": "successfactors",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 11
+   "last_count": 12
   },
   "에이블리": {
    "adapter": "ably",
@@ -111,11 +111,11 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 2
+   "last_count": 3
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 34,
+   "fail_streak": 35,
    "initialized": true,
    "last_count": 25
   },
@@ -140,25 +140,25 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 72
+   "last_count": 71
   },
   "크림": {
    "adapter": "naver",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 6
+   "last_count": 5
   },
   "토스": {
    "adapter": "toss",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 258
+   "last_count": 255
   },
   "힐링페이퍼(강남언니)": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 44
+   "last_count": 42
   }
  },
  "jobs": {
@@ -8314,6 +8314,14 @@
    "status": "filtered",
    "title": "[신입/경력] '26년 AMOREPACIFIC 판매사원 채용_북촌 설화수의 집(글로벌)"
   },
+  "아모레퍼시픽|1372068466": {
+   "attempts": 0,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "reason": "자격요건 3년 이상: 경력: 해외영업 또는 해외사업 경험 3년 이상",
+   "status": "filtered",
+   "title": "[경력] '26년 AMOREPACIFIC 경력채용_글로벌(EMEA) 사업개발 담당"
+  },
   "에이블리|0Eu5yjmY": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -10050,6 +10058,14 @@
    "status": "filtered",
    "title": "카카오톡 선물하기 마케팅_어시스턴트"
   },
+  "카카오|P-14625": {
+   "attempts": 0,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "reason": "고용형태: 어시스턴트",
+   "status": "filtered",
+   "title": "카카오프렌즈 라이선스 사업 운영 지원_어시스턴트"
+  },
   "카카오게임즈|151266": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -10289,6 +10305,14 @@
    "reason": "직무 제외 (제목: 영상)",
    "status": "filtered",
    "title": "[체험형 인턴] 영상팀 인턴 채용"
+  },
+  "카카오게임즈|249559": {
+   "attempts": 0,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "reason": "직무 제외 (제목: 마케팅)",
+   "status": "filtered",
+   "title": "[경력] 글로벌 UA(퍼포먼스)마케팅 담당자 영입"
   },
   "카카오뱅크|203574": {
    "attempts": 0,
@@ -14521,6 +14545,14 @@
    "reason": "직무 제외 (직군: compensation)",
    "status": "filtered",
    "title": "Compensation Manager (Operations)"
+  },
+  "토스|7675099003": {
+   "attempts": 0,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "reason": "직무 제외 (제목: finance)",
+   "status": "filtered",
+   "title": "Research Fellow (Digital Finance)"
   },
   "토스|7683460003": {
    "attempts": 0,
