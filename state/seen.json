@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 48,
+   "fail_streak": 49,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 2,
+   "fail_streak": 3,
    "initialized": true,
    "last_count": 120
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 2,
+   "fail_streak": 3,
    "initialized": true,
    "last_count": 120
   },
@@ -103,7 +103,7 @@
   },
   "카카오": {
    "adapter": "kakao",
-   "fail_streak": 0,
+   "fail_streak": 1,
    "initialized": true,
    "last_count": 16
   },
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 38,
+   "fail_streak": 39,
    "initialized": true,
    "last_count": 25
   },
