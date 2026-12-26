@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 51,
+   "fail_streak": 52,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 1,
+   "fail_streak": 0,
    "initialized": true,
    "last_count": 120
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 1,
+   "fail_streak": 0,
    "initialized": true,
    "last_count": 120
   },
@@ -57,7 +57,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 99
+   "last_count": 101
   },
   "백패커": {
    "adapter": "greeting",
@@ -103,7 +103,7 @@
   },
   "카카오": {
    "adapter": "kakao",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "initialized": true,
    "last_count": 16
   },
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 41,
+   "fail_streak": 42,
    "initialized": true,
    "last_count": 25
   },
@@ -6578,6 +6578,14 @@
    "status": "filtered",
    "title": "Buying MD (무신사 뷰티)"
   },
+  "무신사|249539": {
+   "attempts": 0,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "reason": "직무 제외 (제목: md)",
+   "status": "filtered",
+   "title": "MD (글로벌패션, 29CM)"
+  },
   "무신사|249542": {
    "attempts": 0,
    "first_seen": "2026-12-23",
@@ -6585,6 +6593,14 @@
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "글로벌 패션 MD"
+  },
+  "무신사|249543": {
+   "attempts": 0,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "reason": "직무 제외 (제목: md)",
+   "status": "filtered",
+   "title": "위탁 MD (글로벌패션)"
   },
   "백패커|162371": {
    "attempts": 0,
