@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 56,
+   "fail_streak": 57,
    "initialized": true,
    "last_count": 7
   },
@@ -21,7 +21,7 @@
    "adapter": "naver",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 15
+   "last_count": 16
   },
   "네이버페이": {
    "adapter": "naver",
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "initialized": true,
    "last_count": 120
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "initialized": true,
    "last_count": 120
   },
@@ -57,7 +57,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 101
+   "last_count": 102
   },
   "백패커": {
    "adapter": "greeting",
@@ -75,13 +75,13 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 61
+   "last_count": 60
   },
   "아모레퍼시픽": {
    "adapter": "successfactors",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 12
+   "last_count": 13
   },
   "에이블리": {
    "adapter": "ably",
@@ -99,7 +99,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 42
+   "last_count": 41
   },
   "카카오": {
    "adapter": "kakao",
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 46,
+   "fail_streak": 47,
    "initialized": true,
    "last_count": 25
   },
@@ -128,13 +128,13 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 3
+   "last_count": 4
   },
   "카카오페이": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 41
+   "last_count": 40
   },
   "컬리": {
    "adapter": "greeting",
@@ -152,7 +152,7 @@
    "adapter": "toss",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 214
+   "last_count": 215
   },
   "힐링페이퍼(강남언니)": {
    "adapter": "greeting",
@@ -1001,6 +1001,14 @@
    "reason": "",
    "status": "sent",
    "title": "[네이버웹툰] UGC 크리에이터 운영 (체험형 인턴)"
+  },
+  "네이버|30005876": {
+   "attempts": 0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "reason": "직무 제외 (제목: 마케팅)",
+   "status": "filtered",
+   "title": "[네이버웹툰] 퍼포먼스 마케팅 크리에이티브 (체험형 인턴)"
   },
   "네이버|30005877": {
    "attempts": 0,
@@ -6554,6 +6562,14 @@
    "status": "filtered",
    "title": "Retail Operation Manager (무신사 스탠다드)"
   },
+  "무신사|249483": {
+   "attempts": 0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "reason": "직무 제외 (제목: marketer)",
+   "status": "filtered",
+   "title": "Growth Marketer (글로벌)"
+  },
   "무신사|249515": {
    "attempts": 0,
    "first_seen": "2026-12-23",
@@ -8121,6 +8137,14 @@
    "reason": "직무 제외 (제목: 마케팅)",
    "status": "filtered",
    "title": "[경력] '26년 AMOREPACIFIC 경력채용_e커머스 퍼포먼스 마케팅 담당"
+  },
+  "아모레퍼시픽|1367008066": {
+   "attempts": 0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "reason": "자격요건 3년 이상: 경력: 해외영업 또는 해외사업/수출 실무 경험 3년 이상",
+   "status": "filtered",
+   "title": "[경력] '26년 AMOREPACIFIC 경력채용_글로벌 사업개발 담당"
   },
   "아모레퍼시픽|1367008666": {
    "attempts": 0,
@@ -11017,6 +11041,14 @@
    "reason": "직무 제외 (제목: 보안)",
    "status": "filtered",
    "title": "보안기술 인프라 보안 담당자"
+  },
+  "카카오엔터테인먼트|249319": {
+   "attempts": 0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "reason": "직무 제외 (제목: 물류)",
+   "status": "filtered",
+   "title": "베리즈 커머스 물류·재고 기획"
   },
   "카카오페이|103673": {
    "attempts": 0,
@@ -16285,7 +16317,7 @@
   "토스|8152041003": {
    "attempts": 0,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-28",
    "reason": "직무 제외 (제목: 상담)",
    "status": "filtered",
    "title": "B2C 외식업계 단순문의 상담원 (정규직) (신입, 경력)"
@@ -16817,6 +16849,14 @@
    "reason": "직무 제외 (직군: ux)",
    "status": "filtered",
    "title": "User Interview Assistant"
+  },
+  "토스|8242253003": {
+   "attempts": 0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "reason": "직무 제외 (제목: sales)",
+   "status": "filtered",
+   "title": "Sales Training Supporter"
   },
   "토스|8242261003": {
    "attempts": 0,
