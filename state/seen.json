@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 57,
+   "fail_streak": 58,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 2,
+   "fail_streak": 3,
    "initialized": true,
    "last_count": 120
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 2,
+   "fail_streak": 3,
    "initialized": true,
    "last_count": 120
   },
@@ -51,13 +51,13 @@
    "adapter": "greenhouse",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 44
+   "last_count": 45
   },
   "무신사": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 102
+   "last_count": 104
   },
   "백패커": {
    "adapter": "greeting",
@@ -99,7 +99,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 41
+   "last_count": 40
   },
   "카카오": {
    "adapter": "kakao",
@@ -111,11 +111,11 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 3
+   "last_count": 4
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 47,
+   "fail_streak": 48,
    "initialized": true,
    "last_count": 25
   },
@@ -128,7 +128,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 4
+   "last_count": 5
   },
   "카카오페이": {
    "adapter": "greeting",
@@ -4738,6 +4738,14 @@
    "status": "filtered",
    "title": "Product Designer (인턴) - 커뮤니티"
   },
+  "당근|8155959003": {
+   "attempts": 0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "reason": "고용형태: 계약",
+   "status": "filtered",
+   "title": "Operations Manager (계약직) - 브랜딩"
+  },
   "당근|8197459003": {
    "attempts": 0,
    "first_seen": "2026-11-06",
@@ -6617,6 +6625,22 @@
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "위탁 MD (글로벌패션)"
+  },
+  "무신사|249762": {
+   "attempts": 0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "reason": "직무 제외 (제목: sales)",
+   "status": "filtered",
+   "title": "Global Sales Lead (Beauty PB)"
+  },
+  "무신사|249791": {
+   "attempts": 0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "reason": "경력 7년 이상",
+   "status": "filtered",
+   "title": "Product Manager (무신사페이먼츠)"
   },
   "백패커|162371": {
    "attempts": 0,
@@ -10357,7 +10381,7 @@
   "카카오게임즈|243146": {
    "attempts": 0,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-28",
    "reason": "직무 제외 (제목: 마케팅)",
    "status": "filtered",
    "title": "[체험형 인턴] 도깨비의 세계 마케팅 인턴 채용"
@@ -11025,6 +11049,14 @@
    "reason": "직무 제외 (제목: ir)",
    "status": "filtered",
    "title": "IR 시니어 담당자 (글로벌 투자자 커뮤니케이션 및 주요 거래 지원)"
+  },
+  "카카오엔터테인먼트|249293": {
+   "attempts": 0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "reason": "직무 제외 (제목: engineer)",
+   "status": "filtered",
+   "title": "AI Lab ML Engineer"
   },
   "카카오엔터테인먼트|249296": {
    "attempts": 0,
@@ -14389,7 +14421,7 @@
   "토스|7481097003": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-28",
    "reason": "직무 제외 (직군: customer)",
    "status": "filtered",
    "title": "토스쇼핑 데이터 라벨러 (팀원)"
