@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 59,
+   "fail_streak": 60,
    "initialized": true,
    "last_count": 7
   },
@@ -21,7 +21,7 @@
    "adapter": "naver",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 16
+   "last_count": 18
   },
   "네이버페이": {
    "adapter": "naver",
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "initialized": true,
    "last_count": 120
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "initialized": true,
    "last_count": 120
   },
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 49,
+   "fail_streak": 50,
    "initialized": true,
    "last_count": 25
   },
@@ -134,7 +134,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 40
+   "last_count": 41
   },
   "컬리": {
    "adapter": "greeting",
@@ -152,7 +152,7 @@
    "adapter": "toss",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 215
+   "last_count": 216
   },
   "힐링페이퍼(강남언니)": {
    "adapter": "greeting",
@@ -1018,6 +1018,14 @@
    "status": "filtered",
    "title": "[NAVER CLOUD] 비즈니스 영업/파트너 지원 (계약)"
   },
+  "네이버|30005891": {
+   "attempts": 0,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "reason": "",
+   "status": "sent",
+   "title": "[네이버웹툰] 소셜 콘텐츠 기획 및 제작 (체험형 인턴)"
+  },
   "네이버|30005894": {
    "attempts": 0,
    "first_seen": "2026-12-24",
@@ -1025,6 +1033,14 @@
    "reason": "직무 제외 (제목: 애니메이션)",
    "status": "filtered",
    "title": "[네이버웹툰] 애니메이션 외부 제작 관리 담당 (Animation Production Manager) (경력)"
+  },
+  "네이버|30005901": {
+   "attempts": 0,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "reason": "직무 제외 (제목: 마케터)",
+   "status": "filtered",
+   "title": "[SNOW] 브라질 컨텐츠 마케터 (계약직)"
   },
   "넥슨|10009": {
    "attempts": 0,
@@ -11690,6 +11706,14 @@
    "status": "filtered",
    "title": "프로덕트 매니저 - AI 플랫폼"
   },
+  "카카오페이|249850": {
+   "attempts": 0,
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "reason": "직무 제외 (제목: 엔지니어)",
+   "status": "filtered",
+   "title": "시스템 엔지니어 - 클라우드 인프라"
+  },
   "카카오페이|93966": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -16789,7 +16813,7 @@
   "토스|8232299003": {
    "attempts": 0,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-29",
    "reason": "직무 제외 (제목: engineer)",
    "status": "filtered",
    "title": "토스증권 Data Engineer  적극 채용 (~12/31)"
@@ -17524,6 +17548,7 @@
   "네이버|[네이버웹툰] cuts make 기획 (체험형 인턴)": "2026-11-30",
   "네이버|[네이버웹툰] ugc 크리에이터 운영 (체험형 인턴)": "2026-12-23",
   "네이버|[네이버웹툰] 글로벌웹툰 콘텐츠 기획/운영 (체험형 인턴)": "2026-11-24",
+  "네이버|[네이버웹툰] 소셜 콘텐츠 기획 및 제작 (체험형 인턴)": "2026-12-29",
   "네이버|[네이버웹툰] 출판 사업 총괄 (리드)(경력)": "2026-11-11",
   "네이버|[네이버웹툰] 캐릭터 ai 모델 기획 및 테스트 (체험형 인턴)": "2026-12-09",
   "넥슨|[ai본부] ai hub실 ai context 엔지니어 (llm, rag / 컨텍스트 데이터 분석)": "2026-12-08",
