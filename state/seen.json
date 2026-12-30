@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 61,
+   "fail_streak": 62,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 6,
+   "fail_streak": 7,
    "initialized": true,
    "last_count": 120
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 6,
+   "fail_streak": 7,
    "initialized": true,
    "last_count": 120
   },
@@ -75,7 +75,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 60
+   "last_count": 58
   },
   "아모레퍼시픽": {
    "adapter": "successfactors",
@@ -99,11 +99,11 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 40
+   "last_count": 38
   },
   "카카오": {
    "adapter": "kakao",
-   "fail_streak": 1,
+   "fail_streak": 0,
    "initialized": true,
    "last_count": 16
   },
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 51,
+   "fail_streak": 52,
    "initialized": true,
    "last_count": 25
   },
@@ -134,7 +134,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 41
+   "last_count": 43
   },
   "컬리": {
    "adapter": "greeting",
@@ -152,13 +152,13 @@
    "adapter": "toss",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 215
+   "last_count": 214
   },
   "힐링페이퍼(강남언니)": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 41
+   "last_count": 42
   }
  },
  "jobs": {
@@ -9957,7 +9957,7 @@
   "카카오|P-14540": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "직무 제외 (제목: qa)",
    "status": "filtered",
    "title": "커머스 식품 QA 담당자 (신입/경력)"
@@ -9965,7 +9965,7 @@
   "카카오|P-14541": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "자격요건 10년 이상: 물류, SCM, 이커머스, 리테일 사업자에서 신선식품 직매입 상품의 SCM 운영 및 수요 예측/재고 계획 관련 경험이 10년 이상 있으신 분",
    "status": "filtered",
    "title": "직매입 수요예측 및 재고계획 관리자 (경력)"
@@ -10013,7 +10013,7 @@
   "카카오|P-14564": {
    "attempts": 0,
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "자격요건 5년 이상: 플랫폼 또는 서비스 기획 경력 5년 이상이신 분",
    "status": "filtered",
    "title": "카카오 SSP 플랫폼 애드핏 PM (경력)"
@@ -10085,7 +10085,7 @@
   "카카오|P-14583": {
    "attempts": 0,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "직무 제외 (제목: 정산)",
    "status": "filtered",
    "title": "선물하기/톡딜 쇼핑 판매자 정산 운영_어시스턴트"
@@ -10125,7 +10125,7 @@
   "카카오|P-14589": {
    "attempts": 0,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "직무 제외 (제목: 영상)",
    "status": "filtered",
    "title": "카카오비즈니스 영상 콘텐츠 제작 및 라이브 운영 담당자"
@@ -10173,7 +10173,7 @@
   "카카오|P-14606": {
    "attempts": 0,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "직무 제외 (제목: 마케팅)",
    "status": "filtered",
    "title": "커머스마케팅_어시스턴트"
@@ -10181,7 +10181,7 @@
   "카카오|P-14607": {
    "attempts": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "인플루언서 제휴_어시스턴트"
@@ -10197,7 +10197,7 @@
   "카카오|P-14609": {
    "attempts": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "카카오 쇼핑라이브 운영 제휴_어시스턴트"
@@ -10205,7 +10205,7 @@
   "카카오|P-14611": {
    "attempts": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "가공식품CM_어시스턴트"
@@ -10213,7 +10213,7 @@
   "카카오|P-14612": {
    "attempts": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "직무 제외 (제목: 정산)",
    "status": "filtered",
    "title": "카카오 쇼핑라이브 인플루언서 운영/정산_어시스턴트"
@@ -10221,7 +10221,7 @@
   "카카오|P-14615": {
    "attempts": 0,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "선물하기 및 톡딜 AMD_어시스턴트"
@@ -10229,7 +10229,7 @@
   "카카오|P-14618": {
    "attempts": 0,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "카카오 선물하기 멀티IP CM_어시스턴트"
@@ -10237,7 +10237,7 @@
   "카카오|P-14620": {
    "attempts": 0,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "카카오 메이커스 콘텐츠_어시스턴트"
@@ -10245,7 +10245,7 @@
   "카카오|P-14622": {
    "attempts": 0,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "직무 제외 (제목: md)",
    "status": "filtered",
    "title": "카카오메이커스 MD_어시스턴트"
@@ -10253,7 +10253,7 @@
   "카카오|P-14623": {
    "attempts": 0,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "직무 제외 (제목: 마케팅)",
    "status": "filtered",
    "title": "카카오톡 선물하기 마케팅_어시스턴트"
@@ -10261,7 +10261,7 @@
   "카카오|P-14625": {
    "attempts": 0,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "reason": "고용형태: 어시스턴트",
    "status": "filtered",
    "title": "카카오프렌즈 라이선스 사업 운영 지원_어시스턴트"
@@ -11737,6 +11737,22 @@
    "reason": "직무 제외 (제목: 엔지니어)",
    "status": "filtered",
    "title": "시스템 엔지니어 - 클라우드 인프라"
+  },
+  "카카오페이|250181": {
+   "attempts": 0,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "reason": "직무 제외 (제목: 상담)",
+   "status": "filtered",
+   "title": "[어시스턴트] 보험 상담 내비게이션 기획/운영 지원"
+  },
+  "카카오페이|250196": {
+   "attempts": 0,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "reason": "고용형태: 어시스턴트",
+   "status": "filtered",
+   "title": "[어시스턴트] 보험 서비스 운영 지원"
   },
   "카카오페이|93966": {
    "attempts": 0,
@@ -17521,6 +17537,14 @@
    "reason": "직무 제외 (제목: 마케터)",
    "status": "filtered",
    "title": "[신사업] 영어권 마케터 (계약직)"
+  },
+  "힐링페이퍼(강남언니)|249919": {
+   "attempts": 0,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "reason": "직무 제외 (제목: 마케터)",
+   "status": "filtered",
+   "title": "[강남언니] 영미권 콘텐츠 마케터"
   },
   "힐링페이퍼(강남언니)|5161": {
    "attempts": 0,
