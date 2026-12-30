@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 62,
+   "fail_streak": 63,
    "initialized": true,
    "last_count": 7
   },
@@ -21,7 +21,7 @@
    "adapter": "naver",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 17
+   "last_count": 16
   },
   "네이버페이": {
    "adapter": "naver",
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 7,
+   "fail_streak": 8,
    "initialized": true,
    "last_count": 120
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 7,
+   "fail_streak": 8,
    "initialized": true,
    "last_count": 120
   },
@@ -57,13 +57,13 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 106
+   "last_count": 108
   },
   "백패커": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 18
+   "last_count": 17
   },
   "뱅크샐러드": {
    "adapter": "banksalad",
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 52,
+   "fail_streak": 53,
    "initialized": true,
    "last_count": 25
   },
@@ -134,31 +134,31 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 43
+   "last_count": 42
   },
   "컬리": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 71
+   "last_count": 69
   },
   "크림": {
    "adapter": "naver",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 7
+   "last_count": 8
   },
   "토스": {
    "adapter": "toss",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 214
+   "last_count": 213
   },
   "힐링페이퍼(강남언니)": {
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 42
+   "last_count": 41
   }
  },
  "jobs": {
@@ -6682,6 +6682,30 @@
    "status": "filtered",
    "title": "브랜드개발 전략기획 Staff"
   },
+  "무신사|250222": {
+   "attempts": 0,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "reason": "직무 제외 (직군: marketing)",
+   "status": "filtered",
+   "title": "글로벌 온사이트 기획 담당자"
+  },
+  "무신사|250228": {
+   "attempts": 0,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "reason": "직무 제외 (제목: md)",
+   "status": "filtered",
+   "title": "홈 리빙 MD (29CM)"
+  },
+  "무신사|250232": {
+   "attempts": 0,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "reason": "경력 5년 이상",
+   "status": "filtered",
+   "title": "Program Manager (브랜드 성장 프로그램)"
+  },
   "백패커|162371": {
    "attempts": 0,
    "first_seen": "2026-10-15",
@@ -12946,6 +12970,14 @@
    "status": "sent",
    "title": "[KREAM] 오프라인 AMD 체험형 인턴"
   },
+  "크림|30005910": {
+   "attempts": 0,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "reason": "",
+   "status": "sent",
+   "title": "[KREAM] Merchandising(바잉) 체험형 인턴"
+  },
   "토스|4071101003": {
    "attempts": 0,
    "first_seen": "2026-10-31",
@@ -17655,6 +17687,7 @@
   "카카오게임즈|[체험형 인턴] 전략기획 인턴 채용": "2026-11-04",
   "카카오뱅크|ai native 인증 서비스 기획자 (채용연계형 인턴)": "2026-11-20",
   "크림|[kream] global팀 체험형 인턴 모집": "2026-11-26",
+  "크림|[kream] merchandising(바잉) 체험형 인턴": "2026-12-30",
   "크림|[kream] 오프라인 amd 체험형 인턴": "2026-12-30",
   "크림|[kream] 카테고리 amd 체험형 인턴": "2026-12-24",
   "토스|corporate strategy manager (경영 기획)": "2026-12-23",
