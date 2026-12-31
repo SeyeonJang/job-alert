@@ -13,7 +13,7 @@
   },
   "SSG닷컴": {
    "adapter": "shinsegae",
-   "fail_streak": 64,
+   "fail_streak": 65,
    "initialized": true,
    "last_count": 7
   },
@@ -31,13 +31,13 @@
   },
   "넥슨": {
    "adapter": "nexon",
-   "fail_streak": 9,
+   "fail_streak": 10,
    "initialized": true,
    "last_count": 120
   },
   "넥슨코리아": {
    "adapter": "nexon",
-   "fail_streak": 9,
+   "fail_streak": 10,
    "initialized": true,
    "last_count": 120
   },
@@ -57,7 +57,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 108
+   "last_count": 106
   },
   "백패커": {
    "adapter": "greeting",
@@ -81,7 +81,7 @@
    "adapter": "successfactors",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 10
+   "last_count": 11
   },
   "에이블리": {
    "adapter": "ably",
@@ -99,7 +99,7 @@
    "adapter": "greeting",
    "fail_streak": 0,
    "initialized": true,
-   "last_count": 38
+   "last_count": 39
   },
   "카카오": {
    "adapter": "kakao",
@@ -115,7 +115,7 @@
   },
   "카카오뱅크": {
    "adapter": "kakaobank",
-   "fail_streak": 54,
+   "fail_streak": 55,
    "initialized": true,
    "last_count": 25
   },
@@ -8213,7 +8213,7 @@
   "아모레퍼시픽|1366975066": {
    "attempts": 0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "reason": "자격요건 3년 이상: 화장품 제조 경력 3년 이상",
    "status": "filtered",
    "title": "[경력]  '27년 COSVISION 전임직 경력채용_화장품 제조 및 칭량 담당"
@@ -9961,6 +9961,14 @@
    "reason": "경력 5년 이상",
    "status": "filtered",
    "title": "Product Manager (Search & Discovery)"
+  },
+  "와드(캐치테이블)|250316": {
+   "attempts": 0,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "reason": "직무 제외 (직군: marketing)",
+   "status": "filtered",
+   "title": "콘텐츠 운영/관리"
   },
   "와드(캐치테이블)|75705": {
    "attempts": 0,
